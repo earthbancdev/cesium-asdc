@@ -55,8 +55,11 @@ export var timelineOnDataSelect = true;
 export var loadingFinished = false;
 
 export var indexFile =
-  "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/index.json";
-// "/cesium/Apps/ASDC/index.json";
+  (typeof window !== "undefined" &&
+    window.__ASDC_CONFIG__ &&
+    window.__ASDC_CONFIG__.indexFile) ||
+  "/cesium/Apps/ASDC/index.json";
+// legacy: "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/index.json";
 
 export var mousePosition = {};
 

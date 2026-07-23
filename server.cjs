@@ -14,8 +14,7 @@
     import("node-fetch").then(({ default: fetch }) => fetch(...args));
   const JSON5 = require("json5");
   const Cesium = require("cesium");
-  Cesium.Ion.defaultAccessToken =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI1NWZkNGFlZS1iNzVhLTRmNTAtOThmYi1kMTI1MjlmOTVlNjciLCJpZCI6NzIyNTQsImlhdCI6MTYzNTkwNDI4OX0.EXVvJZa8yaugMmQNkc9pjWfrjqeOpZ8Jg7_0Hdwnb1A";
+  Cesium.Ion.defaultAccessToken = process.env.CESIUM_ION_TOKEN || "";
   const https = require("https");
 
   if (!process.env.baseURL) {
@@ -109,6 +108,52 @@
     next();
   });
   // app.use(cookieParser())
+
+  // Runtime configuration for the frontend (consumed by Apps/ASDC/Constants.js
+  // and State.js via window.__ASDC_CONFIG__). Values come from environment vars
+  // so one image serves any deployment.
+  app.get("/cesium/Apps/ASDC/runtime-config.js", function (req, res) {
+    const cfg = {};
+    if (process.env.CESIUM_ION_TOKEN) cfg.ionToken = process.env.CESIUM_ION_TOKEN;
+    if (process.env.baseURL) cfg.baseURL = process.env.baseURL;
+    if (process.env.INDEX_FILE) cfg.indexFile = process.env.INDEX_FILE;
+    res
+      .type("application/javascript")
+      .send("window.__ASDC_CONFIG__=" + JSON.stringify(cfg) + ";");
+  });
+
+  // Optional manifest override: serve a manifest file from MANIFEST_PATH
+  // instead of the copy bundled into the build (lets deployments swap the
+  // public catalog without rebuilding the image).
+  if (process.env.MANIFEST_PATH) {
+    app.get("/cesium/Apps/ASDC/index.json", function (req, res) {
+      res.sendFile(process.env.MANIFEST_PATH);
+    });
+  }
+
+  // Forward /ept/* to the ept-tools process (port 3000 in this container).
+  // In the original deployment the ingress routed this path; standalone runs
+  // need the route so EPT point clouds resolve via ${baseURL}/ept.
+  // INTERNAL_BASE_URL (e.g. http://proxy:8000) replaces the public baseURL in
+  // forwarded ept= parameters, because ept-tools fetches them server-side and
+  // the public hostname may not resolve from inside the container.
+  app.get("/ept/*", function (req, res) {
+    // keep the /ept prefix: ept-tools' route strips the first path segment itself
+    let target = req.originalUrl;
+    if (process.env.INTERNAL_BASE_URL && process.env.baseURL) {
+      target = target
+        .split(encodeURIComponent(process.env.baseURL))
+        .join(encodeURIComponent(process.env.INTERNAL_BASE_URL))
+        .split(process.env.baseURL)
+        .join(process.env.INTERNAL_BASE_URL);
+    }
+    request
+      .get("http://127.0.0.1:3000" + target)
+      .on("error", function (e) {
+        res.status(502).send(String(e));
+      })
+      .pipe(res);
+  });
 
   function checkGzipAndNext(req, res, next) {
     const reqUrl = url.parse(req.url, true);

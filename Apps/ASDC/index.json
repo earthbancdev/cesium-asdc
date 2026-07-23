@@ -1,3798 +1,1081 @@
 {
-  "assets": [
+ "assets": [
+  {
+   "id": 4,
+   "name": "Gillan Ecosphere",
+   "status": "active",
+   "categoryID": 3,
+   "data": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Graham Road Construction Site",
+   "status": "active",
+   "categoryID": 8,
+   "data": [
+    43,
+    44,
+    45,
+    57
+   ]
+  },
+  {
+   "id": 21,
+   "name": "APPF ANU Phenotyping Facility",
+   "status": "active",
+   "categoryID": 9,
+   "data": [
+    73
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Phenospex data (Capsule 3)",
+   "status": "active",
+   "categoryID": 9,
+   "data": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Twelve Apostles",
+   "status": "active",
+   "categoryID": 8,
+   "data": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  }
+ ],
+ "datasets": [
+  {
+   "id": 12,
+   "date": "2019-05-01T00:00:00.000Z",
+   "type": "EPTPointCloud",
+   "position": {
+    "lng": -110.85616158988668,
+    "lat": 31.777620150175906,
+    "height": 1196.9982318100317
+   },
+   "boundingSphereRadius": 259.91579374270424,
+   "url": [
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/15_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/1a_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/1a_u6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_7/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_8/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22-5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/23_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/28_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2b_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2n_10w/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/35a_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/35b_u2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/40_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/41_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/42_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/42_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/4_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/5_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_15/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_16/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_20/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_36/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_39/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_42/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_3w/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_54/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_56/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_60/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_4/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_7/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/9_g1/ept.json"
+   ]
+  },
+  {
+   "id": 13,
+   "date": "2019-09-01T00:00:00.000Z",
+   "type": "EPTPointCloud",
+   "position": {
+    "lng": -110.85607709914827,
+    "lat": 31.777620055117836,
+    "height": 1197.9983704346753
+   },
+   "boundingSphereRadius": 249.51893108253344,
+   "url": [
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/15_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/1a_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/1a_u6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_7/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_8/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/23_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/28_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2b_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2n_10w/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2n_1w/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_6/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_9/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/35a_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/35b_u2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/40_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/41_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/42_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/42_u1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/4_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/5_g1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_1/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_15/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_16/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_20/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_3/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_36/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_39/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_42/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_3w/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_54/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_56/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_60/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_4/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_5/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_7/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_g2/ept.json",
+    "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/9_g1/ept.json"
+   ]
+  },
+  {
+   "id": 14,
+   "type": "GeoJSON",
+   "date": "Constant",
+   "position": {
+    "lng": -110.8593411699667,
+    "lat": 31.825095031592205,
+    "height": 1113.585155344287
+   },
+   "boundingSphereRadius": 6978.01489555672,
+   "url": "https://data.cyverse.org/dav-anon/iplant/commons/cyverse_curated/Gillan_Ecosphere_2021/leaflet_map/suas-footprints.geojson"
+  },
+  {
+   "id": 43,
+   "type": "ModelTileset",
+   "date": "2022-02-13T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_02_13/Scene/tileset_20220213_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 145.04233940133838,
+    "lat": -37.95164761990005,
+    "height": 42.725464447228724
+   },
+   "boundingSphereRadius": 117.35476697192833
+  },
+  {
+   "id": 44,
+   "type": "ModelTileset",
+   "date": "2022-02-20T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_02_20/Model/Scene/tileset_20220220_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 145.04228419808715,
+    "lat": -37.9516236980487,
+    "height": 40.95438585820129
+   },
+   "boundingSphereRadius": 118.18959624227422
+  },
+  {
+   "id": 45,
+   "type": "ModelTileset",
+   "date": "2022-03-13T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_03_13/Scene/tileset_20220313_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 145.04230835238604,
+    "lat": -37.951637116914206,
+    "height": 42.223313470669574
+   },
+   "boundingSphereRadius": 121.64781841736759
+  },
+  {
+   "id": 57,
+   "type": "ModelTileset",
+   "date": "2022-03-27T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_03_27/Scene/tileset_20220327_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 145.0423141127944,
+    "lat": -37.951661635112124,
+    "height": 53.052708650917076
+   },
+   "boundingSphereRadius": 110.28080485612286
+  },
+  {
+   "id": 67,
+   "date": "2022-02-11T00:00:00.000Z",
+   "name": "Orthophoto",
+   "type": "Imagery",
+   "position": {
+    "lng": 148.8762589,
+    "lat": -36.34448705,
+    "height": 16
+   },
+   "bounds": [
+    148.874895,
+    -36.345713,
+    148.8776228,
+    -36.3432611
+   ],
+   "minzoom": 12,
+   "maxzoom": 24,
+   "useProxy": true,
+   "url": "https://s3-us-west-1.amazonaws.com/6-tiles.mapsmadeeasy.com/{x}/3ed73f18925c481ba0ac0386226a8caa/7b405e881b3c4cad944de2dd5be37926/{z}/{x}/{reverseY}.png"
+  },
+  {
+   "id": 68,
+   "date": "2022-02-11T00:00:00.000Z",
+   "name": "Orthophoto",
+   "type": "Imagery",
+   "position": {
+    "lng": 148.81282985,
+    "lat": -36.3728385,
+    "height": 16
+   },
+   "bounds": [
+    148.8117525,
+    -36.37342,
+    148.8139072,
+    -36.372257
+   ],
+   "minzoom": 12,
+   "maxzoom": 24,
+   "useProxy": true,
+   "url": "https://s3-us-west-1.amazonaws.com/1-tiles.mapsmadeeasy.com/{x}/3ed73f18925c481ba0ac0386226a8caa/d8f0479d98aa45358c142146f69b6461/{z}/{x}/{reverseY}.png"
+  },
+  {
+   "id": 73,
+   "type": "ModelTileset",
+   "name": "Research School of Biology - tiled",
+   "url": "ion",
+   "assetId": 942295,
+   "position": {
+    "lng": 149.1170704094,
+    "lat": -35.27873980283574,
+    "height": 592.1895133636085
+   },
+   "boundingSphereRadius": 169.45259911684582,
+   "/zoom": "boundingSphere",
+   "source": [
     {
-      "id": 1,
-      "name": "NUE",
-      "status": "active",
-      "categoryID": 1,
-      "data": [1, 2, 3]
+     "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_simplified_3d_mesh.gltf"
     },
     {
-      "id": 2,
-      "name": "VBIR",
-      "status": "active",
-      "categoryID": 1,
-      "data": [4, 5, 6, 7, 8, 9, 10]
+     "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/buffer.bin"
     },
     {
-      "id": 3,
-      "name": "Gegedzerick Rd",
-      "status": "active",
-      "categoryID": 2,
-      "data": [11]
-    },
-    {
-      "id": 4,
-      "name": "Gillan Ecosphere",
-      "status": "active",
-      "categoryID": 3,
-      "data": [12, 13, 14]
-    },
-    {
-      "id": 5,
-      "name": "Dryandra Model",
-      "status": "active",
-      "categoryID": 5,
-      "data": [15]
-    },
-    {
-      "id": 6,
-      "name": "Dryandra Point Cloud",
-      "status": "active",
-      "categoryID": 5,
-      "data": [16]
-    },
-    {
-      "id": 7,
-      "name": "Graffiti Model",
-      "status": "active",
-      "categoryID": 5,
-      "data": [17]
-    },
-    {
-      "id": 8,
-      "name": "Graffiti Point Cloud",
-      "status": "active",
-      "categoryID": 5,
-      "data": [18]
-    },
-    {
-      "id": 9,
-      "name": "Perisher",
-      "status": "active",
-      "categoryID": 4,
-      "data": [19, 41]
-    },
-    {
-      "id": 10,
-      "name": "Falls Creek",
-      "status": "active",
-      "categoryID": 4,
-      "data": [20, 42]
-    },
-    {
-      "id": 11,
-      "name": "Adelaide Hills",
-      "status": "active",
-      "categoryID": 7,
-      "data": [103, 104, 105, 106, 107, 108]
-    },
-    {
-      "id": 12,
-      "name": "Kangaroo Island",
-      "status": "active",
-      "categoryID": 7,
-      "data": [109, 110, 111, 112, 113, 114, 115]
-    },
-    {
-      "id": 16,
-      "name": "Apple maps car",
-      "status": "active",
-      "categoryID": 6,
-      "data": [30]
-    },
-    {
-      "id": 18,
-      "name": "Coolama",
-      "status": "active",
-      "categoryID": 2,
-      "data": [31, 116, 32, 33, 34, 35]
-    },
-    {
-      "id": 19,
-      "name": "Doran",
-      "status": "active",
-      "categoryID": 2,
-      "data": [36, 117, 37, 38, 39, 40]
-    },
-    {
-      "id": 20,
-      "name": "Graham Road Construction Site",
-      "status": "active",
-      "categoryID": 8,
-      "data": [43, 44, 45, 57]
-    },
-    {
-      "id": 21,
-      "name": "APPF ANU Phenotyping Facility",
-      "status": "active",
-      "categoryID": 9,
-      "data": [73, 70, 66, 101, 102, 71, 72]
-    },
-    {
-      "id": 22,
-      "name": "STAR",
-      "status": "active",
-      "categoryID": 1,
-      "data": [58, 59, 60, 61, 62, 63, 64, 65]
-    },
-    {
-      "id": 23,
-      "name": "Phenospex data (Capsule 3)",
-      "status": "active",
-      "categoryID": 9,
-      "data": [
-        93, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90,
-        91, 92
-      ]
-    },
-    {
-      "id": 24,
-      "name": "Twelve Apostles",
-      "status": "active",
-      "categoryID": 8,
-      "data": [94, 95, 96, 97, 98, 99, 100]
+     "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_texture.jpg"
     }
-  ],
-  "datasets": [
-    {
-      "id": 1,
-      "type": "PointCloud",
-      "date": "2017-07-21T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE_20170721_M1_RGB_group1_densified_point_cloud/tileset.json",
-      "position": {
-        "lng": 138.47000435251135,
-        "lat": -34.34410884575452,
-        "height": 43.99979598112131
-      },
-      "boundingSphereRadius": 88.32003627222949,
-      "source": {
-        "url": "s3://appf-anu/Cesium/NUE/NUE_20170721_M1_RGB_group1_densified_point_cloud/NUE_20170721_M1_RGB_group1_densified_point_cloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE/ept/NUE_20170721_M1_RGB_group1_densified_point_cloud/ept.json"
-      }
-    },
-    {
-      "id": 2,
-      "type": "PointCloud",
-      "date": "2017-09-22T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE_20170922_M2_RGB_group1_densified_point_cloud/tileset.json",
-      "position": {
-        "lng": 138.46997257929362,
-        "lat": -34.34408114334087,
-        "height": 43.99983402379628
-      },
-      "boundingSphereRadius": 79.66113801914958,
-      "source": {
-        "url": "s3://appf-anu/Cesium/NUE/NUE_20170922_M2_RGB_group1_densified_point_cloud/NUE_20170922_M2_RGB_group1_densified_point_cloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE/ept/NUE_20170922_M2_RGB_group1_densified_point_cloud/ept.json"
-      }
-    },
-    {
-      "id": 3,
-      "type": "PointCloud",
-      "date": "2017-10-16T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE_20171016_M4_RGB_group1_densified_point_cloud/tileset.json",
-      "position": {
-        "lng": 138.46996144569067,
-        "lat": -34.34408992813137,
-        "height": 42.999779667292145
-      },
-      "boundingSphereRadius": 91.78358847935698,
-      "source": {
-        "url": "s3://appf-anu/Cesium/NUE/NUE_20171016_M4_RGB_group1_densified_point_cloud/NUE_20171016_M4_RGB_group1_densified_point_cloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/NUE/ept/NUE_20171016_M4_RGB_group1_densified_point_cloud/ept.json"
-      }
-    },
-    {
-      "id": 4,
-      "type": "PointCloud",
-      "date": "2019-07-02T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190702_VBIR_1_DenseCloud/tileset.json",
-      "position": {
-        "lng": 142.9807932458059,
-        "lat": -35.76086681002111,
-        "height": 87.99976258278798
-      },
-      "boundingSphereRadius": 95.2649054397572,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_VBIR/20190702_VBIR_1_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190702_VBIR_1_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 5,
-      "type": "PointCloud",
-      "date": "2019-08-01T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190801_VBIR_2_DenseCloud/tileset.json",
-      "position": {
-        "lng": 142.98081513338565,
-        "lat": -35.76085743488859,
-        "height": 87.99977113762627
-      },
-      "boundingSphereRadius": 93.53279916333481,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_VBIR/20190801_VBIR_2_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190801_VBIR_2_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 6,
-      "type": "PointCloud",
-      "date": "2019-08-30T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190830_VBIR_3_DenseCloud/tileset.json",
-      "position": {
-        "lng": 142.98079369270604,
-        "lat": -35.76088483182243,
-        "height": 87.99976258120795
-      },
-      "boundingSphereRadius": 95.26490544047932,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_VBIR/20190830_VBIR_3_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20190830_VBIR_3_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 7,
-      "type": "PointCloud",
-      "date": "2019-10-01T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20191001_VBIR_4_DenseCloud/tileset.json",
-      "position": {
-        "lng": 142.98080474815683,
-        "lat": -35.7608846496957,
-        "height": 87.9997625830241
-      },
-      "boundingSphereRadius": 95.26490516117929,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_VBIR/20191001_VBIR_4_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20191001_VBIR_4_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 8,
-      "type": "PointCloud",
-      "date": "2019-10-15T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20191015_VBIR_5_DenseCloud/tileset.json",
-      "position": {
-        "lng": 142.98081558015485,
-        "lat": -35.76087545666744,
-        "height": 86.99976258171239
-      },
-      "boundingSphereRadius": 95.26489491013635,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_VBIR/20191015_VBIR_5_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/20191015_VBIR_5_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 9,
-      "type": "GeoJSON",
-      "date": "Constant",
-      "position": {
-        "lng": 142.9810840776032,
-        "lat": -35.76086813381027,
-        "height": 86.11466283169541
-      },
-      "boundingSphereRadius": 37.03363064520736,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/VBIR_EM3.geojson"
-    },
-    {
-      "id": 10,
-      "type": "GeoJSON",
-      "date": "Constant",
-      "position": {
-        "lng": 142.98064918330766,
-        "lat": -35.76086790056169,
-        "height": 86.56694773741798
-      },
-      "boundingSphereRadius": 43.25577106866934,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_VBIR/VBIR_S2M3.geojson"
-    },
-    {
-      "id": 11,
-      "type": "PointCloud",
-      "date": "2021-05-21T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/USLN-GegedzerickRoad_2021-05-21-odm_georeferenced_model/tileset.json",
-      "position": {
-        "lng": 148.84897057224302,
-        "lat": -36.371437446595635,
-        "height": 963.2143831961985
-      },
-      "boundingSphereRadius": 602.8668063852829,
-      "source": {
-        "url": "s3://appf-anu/Cesium/USLN/USLN-GegedzerickRoad_2021-05-21-odm_georeferenced_model.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/USLN/USLN-GegedzerickRoad_2021-05-21-odm_georeferenced_model_ept/ept.json"
-      }
-    },
-    {
-      "id": 12,
-      "date": "2019-05-01T00:00:00.000Z",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": -110.85616158988668,
-        "lat": 31.777620150175906,
-        "height": 1196.9982318100317
-      },
-      "boundingSphereRadius": 259.91579374270424,
-      "url": [
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/15_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/1a_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/1a_u6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_7/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_8/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/21_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22-5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/22_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/23_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/28_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2b_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2n_10w/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/2s_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/35a_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/35b_u2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/40_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/41_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/42_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/42_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/4_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/5_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_15/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_16/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_20/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_36/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_39/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6a_42/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_3w/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_54/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_56/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/6b_60/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_4/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_7/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/8_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/may_2019/9_g1/ept.json"
-      ]
-    },
-    {
-      "id": 13,
-      "date": "2019-09-01T00:00:00.000Z",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": -110.85607709914827,
-        "lat": 31.777620055117836,
-        "height": 1197.9983704346753
-      },
-      "boundingSphereRadius": 249.51893108253344,
-      "url": [
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/15_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/1a_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/1a_u6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_7/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_8/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/21_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/22_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/23_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/28_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2b_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2n_10w/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2n_1w/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_6/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/2s_9/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/35a_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/35b_u2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/40_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/41_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/42_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/42_u1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/4_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/5_g1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_1/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_15/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_16/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_20/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_3/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_36/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_39/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6a_42/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_3w/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_54/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_56/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/6b_60/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_4/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_5/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_7/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/8_g2/ept.json",
-        "https://de.cyverse.org/anon-files/iplant/home/shared/commons_repo/curated/Gillan_Ecosphere_2021/pointclouds/ept/sept_2019/9_g1/ept.json"
-      ]
-    },
-    {
-      "id": 14,
-      "type": "GeoJSON",
-      "date": "Constant",
-      "position": {
-        "lng": -110.8593411699667,
-        "lat": 31.825095031592205,
-        "height": 1113.585155344287
-      },
-      "boundingSphereRadius": 6978.01489555672,
-      "url": "https://data.cyverse.org/dav-anon/iplant/commons/cyverse_curated/Gillan_Ecosphere_2021/leaflet_map/suas-footprints.geojson"
-    },
-    {
-      "id": 15,
-      "type": "Model",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Dryandra+Tree/dryandra-tree-scan.glb",
-      "position": {
-        "lng": 149.1106974606,
-        "lat": -35.2614095095,
-        "height": 636.0639605530833
-      },
-      "rotation": {
-        "heading": 110,
-        "pitch": 0,
-        "roll": -2
-      },
-      "boundingSphereRadius": 6.441569602051442,
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Dryandra+Tree/dryandra-tree-scan.glb"
-      }
-    },
-    {
-      "id": 16,
-      "type": "PointCloud",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Dryandra+Tree/Point+Cloud/tileset.json",
-      "position": {
-        "lng": 149.11070075043358,
-        "lat": -35.26140712234432,
-        "height": 635.9999980371041
-      },
-      "boundingSphereRadius": 8.660524269641662,
-      "source": {
-        "url": "s3://appf-anu/Cesium/Dryandra Tree/Dryandra tree scan v1-poly.laz"
-      }
-    },
-    {
-      "id": 17,
-      "type": "Model",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Graffiti+Underpass/scene.gltf",
-      "position": {
-        "lng": 149.1109390899,
-        "lat": -35.2654136809,
-        "height": 632.9976221420972
-      },
-      "rotation": {
-        "heading": -15,
-        "pitch": 1,
-        "roll": 5
-      },
-      "boundingSphereRadius": 40.8565673471627,
-      "source": [
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Graffiti Underpass/scene.gltf"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Graffiti Underpass/scene.bin"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Graffiti Underpass/textures/material_0_baseColor.jpeg",
-          "dir": "textures"
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "type": "PointCloud",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Graffiti+Underpass/Point+Cloud/tileset.json",
-      "position": {
-        "lng": 149.11093638822885,
-        "lat": -35.265405666129,
-        "height": 632.9998806194479
-      },
-      "boundingSphereRadius": 67.55246959256266,
-      "source": {
-        "url": "s3://appf-anu/Cesium/Graffiti Underpass/Graffiti underpass full v1-poly.laz"
-      }
-    },
-    {
-      "id": 19,
-      "type": "Influx",
-      "station": "AMRF_PER_D01",
-      "name": "Sensor Data (Live)",
-      "startDateTime": "2021-05-28T00:05:00.000Z",
-      "position": {
-        "lng": 148.43065,
-        "lat": -36.3731306,
-        "height": 1594
-      }
-    },
-    {
-      "id": 20,
-      "type": "Influx",
-      "station": "AMRF_FRY_D01",
-      "name": "Sensor Data (Live)",
-      "startDateTime": "2021-05-28T00:05:00.000Z",
-      "position": {
-        "lng": 147.251893,
-        "lat": -36.877349,
-        "height": 1730
-      }
-    },
-    {
-      "id": 21,
-      "type": "PointCloud",
-      "date": "2020-01-08T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/Tilesets/2020-01-08/tileset.json",
-      "position": {
-        "lng": 138.9021865092186,
-        "lat": -34.91427496804004,
-        "height": -278.33450716837154
-      },
-      "boundingSphereRadius": 16781.786952190658
-    },
-    {
-      "id": 22,
-      "type": "PointCloud",
-      "date": "2020-01-15T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/Tilesets/2020-01-15/tileset.json",
-      "position": {
-        "lng": 138.90116329020134,
-        "lat": -34.913293210520536,
-        "height": -267.17322478655007
-      },
-      "boundingSphereRadius": 16595.85120680558
-    },
-    {
-      "id": 23,
-      "type": "PointCloud",
-      "date": "2020-01-26T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/Tilesets/2020-01-26/tileset.json",
-      "position": {
-        "lng": 138.90028810620103,
-        "lat": -34.913278084814415,
-        "height": -257.1732303919009
-      },
-      "boundingSphereRadius": 16595.864426112486
-    },
-    {
-      "id": 24,
-      "type": "PointCloud",
-      "date": "2020-09-09T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/Tilesets/2020-09-09/tileset.json",
-      "position": {
-        "lng": 138.90198768709217,
-        "lat": -34.91170174337471,
-        "height": -276.44252146389294
-      },
-      "boundingSphereRadius": 16905.179485469358
-    },
-    {
-      "id": 25,
-      "type": "PointCloud",
-      "date": "2020-01-27T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/Tilesets/2020-01-27/tileset.json",
-      "position": {
-        "lng": 137.0997199298238,
-        "lat": -35.77286578665691,
-        "height": -82.45896784225464
-      },
-      "boundingSphereRadius": 62789.22807829081
-    },
-    {
-      "id": 26,
-      "type": "PointCloud",
-      "date": "2020-02-06T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/Tilesets/2020-02-06/tileset.json",
-      "position": {
-        "lng": 137.03584883080674,
-        "lat": -35.822800085646435,
-        "height": -117.93314391959753
-      },
-      "boundingSphereRadius": 73041.55254797498
-    },
-    {
-      "id": 27,
-      "type": "PointCloud",
-      "date": "2020-04-13T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/Tilesets/2020-04-13/tileset.json",
-      "position": {
-        "lng": 137.0369737255388,
-        "lat": -35.866923615587574,
-        "height": -117.9329872626849
-      },
-      "boundingSphereRadius": 73041.77512495751
-    },
-    {
-      "id": 28,
-      "type": "PointCloud",
-      "date": "2020-09-10T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/Tilesets/2020-09-10/tileset.json",
-      "position": {
-        "lng": 137.0651363279417,
-        "lat": -35.85490671026343,
-        "height": -133.140330058937
-      },
-      "boundingSphereRadius": 77030.83283066475
-    },
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 30,
-      "date": "2022-02-18",
-      "type": "PointCloud",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Uploads/16/0/ept/ept-tileset/tileset.json",
-      "position": {
-        "lng": 149.13158416777404,
-        "lat": -35.27021809337814,
-        "height": 570.9999987436971
-      },
-      "boundingSphereRadius": 6.928329798537627,
-      "source": {
-        "url": "s3://appf-anu/Cesium/Uploads/16/0/Apple maps car, Braddon (scaniverse).las"
-      }
-    },
-    {
-      "id": 31,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 148.8762894785008,
-        "lat": -36.34450135893103,
-        "height": 881.9985267056549
-      },
-      "boundingSphereRadius": 237.32666340668663,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/assets/entwine_pointcloud/ept.json",
-      "source": {
-        "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/download/georeferenced_model.laz"
-      }
-    },
-    {
-      "id": 32,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Ortho - NDVI",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.8762539589756,
-        "lat": -36.34449855770722,
-        "height": 16
-      },
-      "bounds": [148.8748486522303, -36.34569865738969, 148.87765926572095, -36.34329845802475],
-      "minzoom": 13,
-      "maxzoom": 24,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/orthophoto/tiles/{z}/{x}/{y}.png?formula=NDVI&bands=RGN&color_map=rdylgn&rescale=-1%2C1"
-    },
-    {
-      "id": 33,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Ortho - RDVI",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.8762539589756,
-        "lat": -36.34449855770722,
-        "height": 16
-      },
-      "bounds": [148.8748486522303, -36.34569865738969, 148.87765926572095, -36.34329845802475],
-      "minzoom": 13,
-      "maxzoom": 24,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/orthophoto/tiles/{z}/{x}/{y}.png?color_map=rdylgn&formula=RDVI&bands=RGN&hillshade=&rescale=-9.710,14.036"
-    },
-    {
-      "id": 34,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "DTM",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.8762539589756,
-        "lat": -36.34449855770722,
-        "height": 16
-      },
-      "bounds": [148.8748486522303, -36.34569865738969, 148.87765926572095, -36.34329845802475],
-      "minzoom": 13,
-      "maxzoom": 24,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/dtm/tiles/{z}/{x}/{y}.png?color_map=viridis&hillshade=6&rescale=851.760009765625%2C869.8734741210938"
-    },
-    {
-      "id": 35,
-      "type": "GeoJSON",
-      "name": "Contours",
-      "date": "2022-02-11T00:00:00.000Z",
-      "position": {
-        "lng": 148.87631867620053,
-        "lat": -36.344509546167295,
-        "height": 875.6806266100472
-      },
-      "boundingSphereRadius": 166.84871806191717,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/USLN/contours_v2.json"
-    },
-    {
-      "id": 36,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 148.81281221028536,
-        "lat": -36.37286615055364,
-        "height": 910.9991832863858
-      },
-      "boundingSphereRadius": 176.69796801283664,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/assets/entwine_pointcloud/ept.json",
-      "source": {
-        "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/download/georeferenced_model.laz"
-      }
-    },
-    {
-      "id": 37,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Ortho - NDVI",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.81285479884917,
-        "lat": -36.37283025695636,
-        "height": 17
-      },
-      "bounds": [
-        148.8118280462011,
-        -36.37341451178607,
-        148.81388155149727,
-        -36.37224600212665
-      ],
-      "minzoom": 14,
-      "maxzoom": 27,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/orthophoto/tiles/{z}/{x}/{y}.png?formula=NDVI&bands=RGN&color_map=rdylgn&rescale=-1%2C1"
-    },
-    {
-      "id": 38,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Ortho - RDVI",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.81285479884917,
-        "lat": -36.37283025695636,
-        "height": 17
-      },
-      "bounds": [
-        148.8118280462011,
-        -36.37341451178607,
-        148.81388155149727,
-        -36.37224600212665
-      ],
-      "minzoom": 14,
-      "maxzoom": 27,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/orthophoto/tiles/{z}/{x}/{y}.png?color_map=rdylgn&formula=RDVI&bands=RGN&hillshade=&rescale=-8.322,15.100"
-    },
-    {
-      "id": 39,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "DTM",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.81285479884917,
-        "lat": -36.37283025695636,
-        "height": 17
-      },
-      "bounds": [
-        148.8118280462011,
-        -36.37341451178607,
-        148.81388155149727,
-        -36.37224600212665
-      ],
-      "minzoom": 14,
-      "maxzoom": 27,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/dtm/tiles/{z}/{x}/{y}.png?color_map=viridis&hillshade=6&rescale=887.8800048828125%2C908.5900268554688"
-    },
-    {
-      "id": 40,
-      "type": "GeoJSON",
-      "name": "Contours",
-      "date": "2022-02-11T00:00:00.000Z",
-      "position": {
-        "lng": 148.81280596821028,
-        "lat": -36.37309160287979,
-        "height": 917.0042392113367
-      },
-      "boundingSphereRadius": 130.7282106932594,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/USLN/Contours_Doran_v2.json"
-    },
-    {
-      "id": 41,
-      "type": "ImageSeries",
-      "name": "Phenocam (Live)",
-      "position": {
-        "lng": 148.43065,
-        "lat": -36.3731306,
-        "height": 1594
-      },
-      "width": 960,
-      "height": 720,
-      "camera": "AMRF_PER_C01",
-      "timeOffset": 3600000,
-      "startDateTime": "2021-03-03T03:00:00.000Z"
-    },
-    {
-      "id": 42,
-      "type": "ImageSeries",
-      "name": "Phenocam (Live)",
-      "position": {
-        "lng": 147.251893,
-        "lat": -36.877349,
-        "height": 1730
-      },
-      "width": 960,
-      "height": 720,
-      "camera": "AMRF_FRY_C01",
-      "startDateTime": "2022-01-10T20:00:00.000Z"
-    },
-    {
-      "id": 43,
-      "type": "ModelTileset",
-      "date": "2022-02-13T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_02_13/Scene/tileset_20220213_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 145.04233940133838,
-        "lat": -37.95164761990005,
-        "height": 42.725464447228724
-      },
-      "boundingSphereRadius": 117.35476697192833
-    },
-    {
-      "id": 44,
-      "type": "ModelTileset",
-      "date": "2022-02-20T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_02_20/Model/Scene/tileset_20220220_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 145.04228419808715,
-        "lat": -37.9516236980487,
-        "height": 40.95438585820129
-      },
-      "boundingSphereRadius": 118.18959624227422
-    },
-    {
-      "id": 45,
-      "type": "ModelTileset",
-      "date": "2022-03-13T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_03_13/Scene/tileset_20220313_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 145.04230835238604,
-        "lat": -37.951637116914206,
-        "height": 42.223313470669574
-      },
-      "boundingSphereRadius": 121.64781841736759
-    },
-    {
-      "id": 46,
-      "date": "2021-04-15T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210415/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 47,
-      "date": "2021-04-16T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210416/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 48,
-      "date": "2021-04-17T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210417/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 49,
-      "date": "2021-04-18T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210418/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 50,
-      "date": "2021-04-19T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210419/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 51,
-      "date": "2021-04-20T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210420/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 52,
-      "date": "2021-04-21T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210421/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 53,
-      "date": "2021-04-22T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210422/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 54,
-      "date": "2021-04-23T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210423/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 55,
-      "date": "2021-04-24T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210424/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 56,
-      "date": "2021-04-25T00:00:00.000Z",
-      "name": "Point Cloud",
-      "type": "EPTPointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9890930951741
-      },
-      "boundingSphereRadius": 4.579436804133652,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210425/ept.json",
-      "zoom": {
-        "position": {
-          "x": -4473969.966870818,
-          "y": 2675859.1648259866,
-          "z": -3663474.1383372117
-        },
-        "orientation": {
-          "direction": {
-            "x": 0.7941747921924697,
-            "y": -0.3512826501722236,
-            "z": -0.4958698409200008
-          },
-          "up": {
-            "x": -0.40632018066784636,
-            "y": 0.29980975284336564,
-            "z": -0.8631442653937109
-          }
-        }
-      }
-    },
-    {
-      "id": 57,
-      "type": "ModelTileset",
-      "date": "2022-03-27T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1012_GrahamRoad_CraneSimulation/2022_03_27/Scene/tileset_20220327_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 145.0423141127944,
-        "lat": -37.951661635112124,
-        "height": 53.052708650917076
-      },
-      "boundingSphereRadius": 110.28080485612286
-    },
-    {
-      "id": 58,
-      "type": "PointCloud",
-      "date": "2019-07-03T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190703_STAR_1_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.7404054818655,
-        "lat": -34.24687205513666,
-        "height": 218.9997795968657
-      },
-      "boundingSphereRadius": 91.79346879227867,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20190703_STAR_1_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190703_STAR_1_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 59,
-      "type": "PointCloud",
-      "date": "2019-08-05T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190805_STAR_2_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.740383537676,
-        "lat": -34.24688066647979,
-        "height": 218.99978783450211
-      },
-      "boundingSphereRadius": 90.0615000738889,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20190805_STAR_2_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190805_STAR_2_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 60,
-      "type": "PointCloud",
-      "date": "2019-08-27T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190827_STAR_3_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.74042694436676,
-        "lat": -34.24688146689739,
-        "height": 218.99978783543114
-      },
-      "boundingSphereRadius": 90.06150130548298,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20190827_STAR_3_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190827_STAR_3_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 61,
-      "type": "PointCloud",
-      "date": "2019-09-10T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190910_STAR_4_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.7404160929295,
-        "lat": -34.246881266855056,
-        "height": 218.99980384126587
-      },
-      "boundingSphereRadius": 86.59756660669856,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20190910_STAR_4_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190910_STAR_4_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 62,
-      "type": "PointCloud",
-      "date": "2019-09-24T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190924_STAR_5_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.74041585172938,
-        "lat": -34.246890278317125,
-        "height": 218.99978783464175
-      },
-      "boundingSphereRadius": 90.06150099819969,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20190924_STAR_5_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20190924_STAR_5_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 63,
-      "type": "PointCloud",
-      "date": "2019-10-21T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20191021_STAR_6_DenseCloud/tileset.json",
-      "position": {
-        "lng": 138.7403832968269,
-        "lat": -34.24688967803289,
-        "height": 218.99979591686247
-      },
-      "boundingSphereRadius": 88.32953258986043,
-      "source": {
-        "url": "s3://appf-anu/Cesium/WheatHub_DPP_STAR/20191021_STAR_6_DenseCloud.laz",
-        "ept": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/20191021_STAR_6_DenseCloud_ept/ept.json"
-      }
-    },
-    {
-      "id": 64,
-      "type": "GeoJSON",
-      "date": "Constant",
-      "position": {
-        "lng": 138.74037825881035,
-        "lat": -34.24700066630621,
-        "height": 218.2016695279111
-      },
-      "boundingSphereRadius": 38.08377708471858,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/STAR_EE3_Buffered_15cm.geojson"
-    },
-    {
-      "id": 65,
-      "type": "GeoJSON",
-      "date": "Constant",
-      "position": {
-        "lng": 138.74040822883975,
-        "lat": -34.24675646529759,
-        "height": 218.93017169074312
-      },
-      "boundingSphereRadius": 36.04630730205071,
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/WheatHub_DPP_STAR/STAR_S2E3_Buffered_15cm.geojson"
-    },
-    {
-      "id": 66,
-      "type": "Model",
-      "name": "Growth Capsule Model 3",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/container/container_light_baked.gltf",
-      "position": {
-        "lng": 149.116541432,
-        "lat": -35.2785529873,
-        "height": 584.5890930951741
-      },
-      "rotation": {
-        "heading": 33,
-        "pitch": 0,
-        "roll": 0
-      },
-      "boundingSphereRadius": 6.354320339206865,
-      "zoom": "boundingSphere",
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/container/container_light_baked.gltf"
-      }
-    },
-    {
-      "id": 67,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Orthophoto",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.8762589,
-        "lat": -36.34448705,
-        "height": 16
-      },
-      "bounds": [148.874895, -36.345713, 148.8776228, -36.3432611],
-      "minzoom": 12,
-      "maxzoom": 24,
-      "useProxy": true,
-      "url": "https://s3-us-west-1.amazonaws.com/6-tiles.mapsmadeeasy.com/{x}/3ed73f18925c481ba0ac0386226a8caa/7b405e881b3c4cad944de2dd5be37926/{z}/{x}/{reverseY}.png"
-    },
-    {
-      "id": 68,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Orthophoto",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.81282985,
-        "lat": -36.3728385,
-        "height": 16
-      },
-      "bounds": [148.8117525, -36.37342, 148.8139072, -36.372257],
-      "minzoom": 12,
-      "maxzoom": 24,
-      "useProxy": true,
-      "url": "https://s3-us-west-1.amazonaws.com/1-tiles.mapsmadeeasy.com/{x}/3ed73f18925c481ba0ac0386226a8caa/d8f0479d98aa45358c142146f69b6461/{z}/{x}/{reverseY}.png"
-    },
-    {
-      "id": 69,
-      "type": "Model",
-      "name": "Research School of Biology - untiled",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_simplified_3d_mesh.gltf",
-      "position": {
-        "lng": 149.1171203434,
-        "lat": -35.2786543851,
-        "height": 637.7020755803
-      },
-      "rotation": {
-        "heading": 88,
-        "pitch": 0,
-        "roll": 0
-      },
-      "boundingSphereRadius": 169.4525991168452,
-      "zoom": "boundingSphere",
-      "source": [
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_simplified_3d_mesh.gltf"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/buffer.bin"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_texture.jpg"
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "type": "Model",
-      "name": "Growth Capsule Model 1",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/container/container_light_baked.gltf",
-      "position": {
-        "lng": 149.1165920163,
-        "lat": -35.2784246748,
-        "height": 583.9890930951741
-      },
-      "rotation": {
-        "heading": 213,
-        "pitch": 0,
-        "roll": 0
-      },
-      "boundingSphereRadius": 6.354320339206865,
-      "zoom": "boundingSphere",
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/container/container_light_baked.gltf"
-      }
-    },
-    {
-      "id": 71,
-      "type": "Model",
-      "name": "Growth Capsule Model 4",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule+4/2022-02-GrowthCapsule04-polycam.glb",
-      "position": {
-        "lng": 149.1164981353,
-        "lat": -35.2785333134,
-        "height": 586.1603884191
-      },
-      "rotation": {
-        "heading": 123.6,
-        "pitch": 0,
-        "roll": 0
-      },
-      "boundingSphereRadius": 8.111670345457522,
-      "zoom": "boundingSphere",
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule+4/2022-02-GrowthCapsule04-polycam.glb"
-      }
-    },
-    {
-      "id": 72,
-      "type": "Model",
-      "name": "Plant Growth Facility",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/PGF/2022-03-APPF+PlantGrowthFacility-polycam.glb",
-      "position": {
-        "lng": 149.1166696509,
-        "lat": -35.2768990094,
-        "height": 588.1603884191
-      },
-      "rotation": {
-        "heading": 215,
-        "pitch": 0,
-        "roll": 0
-      },
-      "boundingSphereRadius": 13.368634786888395,
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/PGF/2022-03-APPF+PlantGrowthFacility-polycam.glb"
-      }
-    },
-    {
-      "id": 73,
-      "type": "ModelTileset",
-      "name": "Research School of Biology - tiled",
-      "url": "ion",
-      "assetId": 942295,
-      "position": {
-        "lng": 149.1170704094,
-        "lat": -35.27873980283574,
-        "height": 592.1895133636085
-      },
-      "boundingSphereRadius": 169.45259911684582,
-      "/zoom": "boundingSphere",
-      "source": [
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_simplified_3d_mesh.gltf"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/buffer.bin"
-        },
-        {
-          "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/RSB/robertson_gh-fullresMesh_texture.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2021-04-07T01:38:49.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.0660602569568423,
-      "url": "ion",
-      "assetId": 1058372,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 74
-    },
-    {
-      "date": "2021-04-08T01:41:23.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2070396661722347,
-      "url": "ion",
-      "assetId": 1058253,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 75
-    },
-    {
-      "date": "2021-04-09T01:43:57.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2073673275302765,
-      "url": "ion",
-      "assetId": 1058259,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 76
-    },
-    {
-      "date": "2021-04-10T01:46:31.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2070096759071995,
-      "url": "ion",
-      "assetId": 1058264,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 77
-    },
-    {
-      "date": "2021-04-11T01:49:05.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.206033134552412,
-      "url": "ion",
-      "assetId": 1058266,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 78
-    },
-    {
-      "date": "2021-04-12T01:51:39.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.204956489832533,
-      "url": "ion",
-      "assetId": 1058268,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 79
-    },
-    {
-      "date": "2021-04-13T01:54:13.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2082058126445636,
-      "url": "ion",
-      "assetId": 1058272,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 80
-    },
-    {
-      "date": "2021-04-14T01:56:47.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2141481239483054,
-      "url": "ion",
-      "assetId": 1058273,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 81
-    },
-    {
-      "date": "2021-04-15T01:59:22.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2197421357005533,
-      "url": "ion",
-      "assetId": 1058275,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 82
-    },
-    {
-      "date": "2021-04-16T02:01:56.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.225047082356328,
-      "url": "ion",
-      "assetId": 1058276,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 83
-    },
-    {
-      "date": "2021-04-17T02:10:17.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2226543969545416,
-      "url": "ion",
-      "assetId": 1058277,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 84
-    },
-    {
-      "date": "2021-04-18T02:12:52.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.227192706372796,
-      "url": "ion",
-      "assetId": 1058279,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 85
-    },
-    {
-      "date": "2021-04-19T02:15:26.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2326780796767376,
-      "url": "ion",
-      "assetId": 1058282,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 86
-    },
-    {
-      "date": "2021-04-20T02:18:01.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.235343887700023,
-      "url": "ion",
-      "assetId": 1058283,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 87
-    },
-    {
-      "date": "2021-04-21T01:36:02.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.235105656879901,
-      "url": "ion",
-      "assetId": 1058286,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 88
-    },
-    {
-      "date": "2021-04-22T01:38:37.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2372642732886159,
-      "url": "ion",
-      "assetId": 1058289,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 89
-    },
-    {
-      "date": "2021-04-23T01:41:12.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2376670315772444,
-      "url": "ion",
-      "assetId": 1058291,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 90
-    },
-    {
-      "date": "2021-04-24T01:43:29.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2406630022304648,
-      "url": "ion",
-      "assetId": 1058292,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 91
-    },
-    {
-      "date": "2021-04-25T01:46:03.000Z",
-      "name": "Point Cloud",
-      "type": "PointCloud",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386,
-        "height": 585.9090930951741
-      },
-      "boundingSphereRadius": 1.2400056219318651,
-      "url": "ion",
-      "assetId": 1058293,
-      "zoom": {
-        "position": {
-            "x": -4473969.021039927,
-            "y": 2675859.8382993676,
-            "z": -3663473.9492901363
-        },
-        "orientation":{
-          "direction": {
-              "x": 0.26524279891146396,
-              "y": -0.687458671780486,
-              "z": -0.6760523886648302
-          },
-          "up": {
-              "x": -0.6808481284039688,
-              "y": 0.3629327741471439,
-              "z": -0.6361804991499435
-          }
-        }
-      },
-      "id": 92
-    },
-    {
-      "id": 93,
-      "type": "CSV",
-      "name": "Graphs",
-      "position": {
-        "lng": 149.1165620163,
-        "lat": -35.2785386386
-      },
-      "graphs": [
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Digital biomass [mm³] Unit 1",
-              "Digital biomass [mm³] Unit 2",
-              "Digital biomass [mm³] Unit 3",
-              "Digital biomass [mm³] Unit 4",
-              "Digital biomass [mm³] Unit 5",
-              "Digital biomass [mm³] Unit 6",
-              "Digital biomass [mm³] Unit 7",
-              "Digital biomass [mm³] Unit 8",
-              "Digital biomass [mm³] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Digital Biomass",
-          "unit": "mm³",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Height [mm] Unit 1",
-              "Height [mm] Unit 2",
-              "Height [mm] Unit 3",
-              "Height [mm] Unit 4",
-              "Height [mm] Unit 5",
-              "Height [mm] Unit 6",
-              "Height [mm] Unit 7",
-              "Height [mm] Unit 8",
-              "Height [mm] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Height",
-          "unit": "mm",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Height Max [mm] Unit 1",
-              "Height Max [mm] Unit 2",
-              "Height Max [mm] Unit 3",
-              "Height Max [mm] Unit 4",
-              "Height Max [mm] Unit 5",
-              "Height Max [mm] Unit 6",
-              "Height Max [mm] Unit 7",
-              "Height Max [mm] Unit 8",
-              "Height Max [mm] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Height Max",
-          "unit": "mm",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness average [] Unit 1",
-              "greenness average [] Unit 2",
-              "greenness average [] Unit 3",
-              "greenness average [] Unit 4",
-              "greenness average [] Unit 5",
-              "greenness average [] Unit 6",
-              "greenness average [] Unit 7",
-              "greenness average [] Unit 8",
-              "greenness average [] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Average",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness bin0 [%] Unit 1",
-              "greenness bin0 [%] Unit 2",
-              "greenness bin0 [%] Unit 3",
-              "greenness bin0 [%] Unit 4",
-              "greenness bin0 [%] Unit 5",
-              "greenness bin0 [%] Unit 6",
-              "greenness bin0 [%] Unit 7",
-              "greenness bin0 [%] Unit 8",
-              "greenness bin0 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Bin0",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness bin1 [%] Unit 1",
-              "greenness bin1 [%] Unit 2",
-              "greenness bin1 [%] Unit 3",
-              "greenness bin1 [%] Unit 4",
-              "greenness bin1 [%] Unit 5",
-              "greenness bin1 [%] Unit 6",
-              "greenness bin1 [%] Unit 7",
-              "greenness bin1 [%] Unit 8",
-              "greenness bin1 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Bin1",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness bin2 [%] Unit 1",
-              "greenness bin2 [%] Unit 2",
-              "greenness bin2 [%] Unit 3",
-              "greenness bin2 [%] Unit 4",
-              "greenness bin2 [%] Unit 5",
-              "greenness bin2 [%] Unit 6",
-              "greenness bin2 [%] Unit 7",
-              "greenness bin2 [%] Unit 8",
-              "greenness bin2 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Bin2",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness bin3 [%] Unit 1",
-              "greenness bin3 [%] Unit 2",
-              "greenness bin3 [%] Unit 3",
-              "greenness bin3 [%] Unit 4",
-              "greenness bin3 [%] Unit 5",
-              "greenness bin3 [%] Unit 6",
-              "greenness bin3 [%] Unit 7",
-              "greenness bin3 [%] Unit 8",
-              "greenness bin3 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Bin3",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "greenness bin4 [%] Unit 1",
-              "greenness bin4 [%] Unit 2",
-              "greenness bin4 [%] Unit 3",
-              "greenness bin4 [%] Unit 4",
-              "greenness bin4 [%] Unit 5",
-              "greenness bin4 [%] Unit 6",
-              "greenness bin4 [%] Unit 7",
-              "greenness bin4 [%] Unit 8",
-              "greenness bin4 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Greenness Bin4",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue average [°] Unit 1",
-              "hue average [°] Unit 2",
-              "hue average [°] Unit 3",
-              "hue average [°] Unit 4",
-              "hue average [°] Unit 5",
-              "hue average [°] Unit 6",
-              "hue average [°] Unit 7",
-              "hue average [°] Unit 8",
-              "hue average [°] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Average",
-          "unit": "°",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue bin0 [%] Unit 1",
-              "hue bin0 [%] Unit 2",
-              "hue bin0 [%] Unit 3",
-              "hue bin0 [%] Unit 4",
-              "hue bin0 [%] Unit 5",
-              "hue bin0 [%] Unit 6",
-              "hue bin0 [%] Unit 7",
-              "hue bin0 [%] Unit 8",
-              "hue bin0 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Bin0",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue bin1 [%] Unit 1",
-              "hue bin1 [%] Unit 2",
-              "hue bin1 [%] Unit 3",
-              "hue bin1 [%] Unit 4",
-              "hue bin1 [%] Unit 5",
-              "hue bin1 [%] Unit 6",
-              "hue bin1 [%] Unit 7",
-              "hue bin1 [%] Unit 8",
-              "hue bin1 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Bin1",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue bin2 [%] Unit 1",
-              "hue bin2 [%] Unit 2",
-              "hue bin2 [%] Unit 3",
-              "hue bin2 [%] Unit 4",
-              "hue bin2 [%] Unit 5",
-              "hue bin2 [%] Unit 6",
-              "hue bin2 [%] Unit 7",
-              "hue bin2 [%] Unit 8",
-              "hue bin2 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Bin2",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue bin3 [%] Unit 1",
-              "hue bin3 [%] Unit 2",
-              "hue bin3 [%] Unit 3",
-              "hue bin3 [%] Unit 4",
-              "hue bin3 [%] Unit 5",
-              "hue bin3 [%] Unit 6",
-              "hue bin3 [%] Unit 7",
-              "hue bin3 [%] Unit 8",
-              "hue bin3 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Bin3",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "hue bin4 [%] Unit 1",
-              "hue bin4 [%] Unit 2",
-              "hue bin4 [%] Unit 3",
-              "hue bin4 [%] Unit 4",
-              "hue bin4 [%] Unit 5",
-              "hue bin4 [%] Unit 6",
-              "hue bin4 [%] Unit 7",
-              "hue bin4 [%] Unit 8",
-              "hue bin4 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Hue Bin4",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Leaf angle [°] Unit 1",
-              "Leaf angle [°] Unit 2",
-              "Leaf angle [°] Unit 3",
-              "Leaf angle [°] Unit 4",
-              "Leaf angle [°] Unit 5",
-              "Leaf angle [°] Unit 6",
-              "Leaf angle [°] Unit 7",
-              "Leaf angle [°] Unit 8",
-              "Leaf angle [°] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Angle",
-          "unit": "°",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Leaf area [mm²] Unit 1",
-              "Leaf area [mm²] Unit 2",
-              "Leaf area [mm²] Unit 3",
-              "Leaf area [mm²] Unit 4",
-              "Leaf area [mm²] Unit 5",
-              "Leaf area [mm²] Unit 6",
-              "Leaf area [mm²] Unit 7",
-              "Leaf area [mm²] Unit 8",
-              "Leaf area [mm²] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Area",
-          "unit": "mm²",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Leaf area index [mm²/mm²] Unit 1",
-              "Leaf area index [mm²/mm²] Unit 2",
-              "Leaf area index [mm²/mm²] Unit 3",
-              "Leaf area index [mm²/mm²] Unit 4",
-              "Leaf area index [mm²/mm²] Unit 5",
-              "Leaf area index [mm²/mm²] Unit 6",
-              "Leaf area index [mm²/mm²] Unit 7",
-              "Leaf area index [mm²/mm²] Unit 8",
-              "Leaf area index [mm²/mm²] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Area Index",
-          "unit": "mm²",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Leaf area (projected) [mm²] Unit 1",
-              "Leaf area (projected) [mm²] Unit 2",
-              "Leaf area (projected) [mm²] Unit 3",
-              "Leaf area (projected) [mm²] Unit 4",
-              "Leaf area (projected) [mm²] Unit 5",
-              "Leaf area (projected) [mm²] Unit 6",
-              "Leaf area (projected) [mm²] Unit 7",
-              "Leaf area (projected) [mm²] Unit 8",
-              "Leaf area (projected) [mm²] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Area (Projected)",
-          "unit": "mm²",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Leaf inclination [mm²/mm²] Unit 1",
-              "Leaf inclination [mm²/mm²] Unit 2",
-              "Leaf inclination [mm²/mm²] Unit 3",
-              "Leaf inclination [mm²/mm²] Unit 4",
-              "Leaf inclination [mm²/mm²] Unit 5",
-              "Leaf inclination [mm²/mm²] Unit 6",
-              "Leaf inclination [mm²/mm²] Unit 7",
-              "Leaf inclination [mm²/mm²] Unit 8",
-              "Leaf inclination [mm²/mm²] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Inclination",
-          "unit": "mm²",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "Light penetration depth [mm] Unit 1",
-              "Light penetration depth [mm] Unit 2",
-              "Light penetration depth [mm] Unit 3",
-              "Light penetration depth [mm] Unit 4",
-              "Light penetration depth [mm] Unit 5",
-              "Light penetration depth [mm] Unit 6",
-              "Light penetration depth [mm] Unit 7",
-              "Light penetration depth [mm] Unit 8",
-              "Light penetration depth [mm] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "Leaf Penetration Depth",
-          "unit": "mm²",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI average [] Unit 1",
-              "NDVI average [] Unit 2",
-              "NDVI average [] Unit 3",
-              "NDVI average [] Unit 4",
-              "NDVI average [] Unit 5",
-              "NDVI average [] Unit 6",
-              "NDVI average [] Unit 7",
-              "NDVI average [] Unit 8",
-              "NDVI average [] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Average",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI bin0 [%] Unit 1",
-              "NDVI bin0 [%] Unit 2",
-              "NDVI bin0 [%] Unit 3",
-              "NDVI bin0 [%] Unit 4",
-              "NDVI bin0 [%] Unit 5",
-              "NDVI bin0 [%] Unit 6",
-              "NDVI bin0 [%] Unit 7",
-              "NDVI bin0 [%] Unit 8",
-              "NDVI bin0 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Bin0",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI bin1 [%] Unit 1",
-              "NDVI bin1 [%] Unit 2",
-              "NDVI bin1 [%] Unit 3",
-              "NDVI bin1 [%] Unit 4",
-              "NDVI bin1 [%] Unit 5",
-              "NDVI bin1 [%] Unit 6",
-              "NDVI bin1 [%] Unit 7",
-              "NDVI bin1 [%] Unit 8",
-              "NDVI bin1 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Bin1",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI bin2 [%] Unit 1",
-              "NDVI bin2 [%] Unit 2",
-              "NDVI bin2 [%] Unit 3",
-              "NDVI bin2 [%] Unit 4",
-              "NDVI bin2 [%] Unit 5",
-              "NDVI bin2 [%] Unit 6",
-              "NDVI bin2 [%] Unit 7",
-              "NDVI bin2 [%] Unit 8",
-              "NDVI bin2 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Bin2",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI bin3 [%] Unit 1",
-              "NDVI bin3 [%] Unit 2",
-              "NDVI bin3 [%] Unit 3",
-              "NDVI bin3 [%] Unit 4",
-              "NDVI bin3 [%] Unit 5",
-              "NDVI bin3 [%] Unit 6",
-              "NDVI bin3 [%] Unit 7",
-              "NDVI bin3 [%] Unit 8",
-              "NDVI bin3 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Bin3",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NDVI bin4 [%] Unit 1",
-              "NDVI bin4 [%] Unit 2",
-              "NDVI bin4 [%] Unit 3",
-              "NDVI bin4 [%] Unit 4",
-              "NDVI bin4 [%] Unit 5",
-              "NDVI bin4 [%] Unit 6",
-              "NDVI bin4 [%] Unit 7",
-              "NDVI bin4 [%] Unit 8",
-              "NDVI bin4 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NDVI Bin4",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI average [] Unit 1",
-              "NPCI average [] Unit 2",
-              "NPCI average [] Unit 3",
-              "NPCI average [] Unit 4",
-              "NPCI average [] Unit 5",
-              "NPCI average [] Unit 6",
-              "NPCI average [] Unit 7",
-              "NPCI average [] Unit 8",
-              "NPCI average [] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Average",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI bin0 [%] Unit 1",
-              "NPCI bin0 [%] Unit 2",
-              "NPCI bin0 [%] Unit 3",
-              "NPCI bin0 [%] Unit 4",
-              "NPCI bin0 [%] Unit 5",
-              "NPCI bin0 [%] Unit 6",
-              "NPCI bin0 [%] Unit 7",
-              "NPCI bin0 [%] Unit 8",
-              "NPCI bin0 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Bin0",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI bin1 [%] Unit 1",
-              "NPCI bin1 [%] Unit 2",
-              "NPCI bin1 [%] Unit 3",
-              "NPCI bin1 [%] Unit 4",
-              "NPCI bin1 [%] Unit 5",
-              "NPCI bin1 [%] Unit 6",
-              "NPCI bin1 [%] Unit 7",
-              "NPCI bin1 [%] Unit 8",
-              "NPCI bin1 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Bin1",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI bin2 [%] Unit 1",
-              "NPCI bin2 [%] Unit 2",
-              "NPCI bin2 [%] Unit 3",
-              "NPCI bin2 [%] Unit 4",
-              "NPCI bin2 [%] Unit 5",
-              "NPCI bin2 [%] Unit 6",
-              "NPCI bin2 [%] Unit 7",
-              "NPCI bin2 [%] Unit 8",
-              "NPCI bin2 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Bin2",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI bin3 [%] Unit 1",
-              "NPCI bin3 [%] Unit 2",
-              "NPCI bin3 [%] Unit 3",
-              "NPCI bin3 [%] Unit 4",
-              "NPCI bin3 [%] Unit 5",
-              "NPCI bin3 [%] Unit 6",
-              "NPCI bin3 [%] Unit 7",
-              "NPCI bin3 [%] Unit 8",
-              "NPCI bin3 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Bin3",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "NPCI bin4 [%] Unit 1",
-              "NPCI bin4 [%] Unit 2",
-              "NPCI bin4 [%] Unit 3",
-              "NPCI bin4 [%] Unit 4",
-              "NPCI bin4 [%] Unit 5",
-              "NPCI bin4 [%] Unit 6",
-              "NPCI bin4 [%] Unit 7",
-              "NPCI bin4 [%] Unit 8",
-              "NPCI bin4 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "NPCI Bin4",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI average [] Unit 1",
-              "PSRI average [] Unit 2",
-              "PSRI average [] Unit 3",
-              "PSRI average [] Unit 4",
-              "PSRI average [] Unit 5",
-              "PSRI average [] Unit 6",
-              "PSRI average [] Unit 7",
-              "PSRI average [] Unit 8",
-              "PSRI average [] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Average",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI bin0 [%] Unit 1",
-              "PSRI bin0 [%] Unit 2",
-              "PSRI bin0 [%] Unit 3",
-              "PSRI bin0 [%] Unit 4",
-              "PSRI bin0 [%] Unit 5",
-              "PSRI bin0 [%] Unit 6",
-              "PSRI bin0 [%] Unit 7",
-              "PSRI bin0 [%] Unit 8",
-              "PSRI bin0 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Bin0",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI bin1 [%] Unit 1",
-              "PSRI bin1 [%] Unit 2",
-              "PSRI bin1 [%] Unit 3",
-              "PSRI bin1 [%] Unit 4",
-              "PSRI bin1 [%] Unit 5",
-              "PSRI bin1 [%] Unit 6",
-              "PSRI bin1 [%] Unit 7",
-              "PSRI bin1 [%] Unit 8",
-              "PSRI bin1 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Bin1",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI bin2 [%] Unit 1",
-              "PSRI bin2 [%] Unit 2",
-              "PSRI bin2 [%] Unit 3",
-              "PSRI bin2 [%] Unit 4",
-              "PSRI bin2 [%] Unit 5",
-              "PSRI bin2 [%] Unit 6",
-              "PSRI bin2 [%] Unit 7",
-              "PSRI bin2 [%] Unit 8",
-              "PSRI bin2 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Bin2",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI bin3 [%] Unit 1",
-              "PSRI bin3 [%] Unit 2",
-              "PSRI bin3 [%] Unit 3",
-              "PSRI bin3 [%] Unit 4",
-              "PSRI bin3 [%] Unit 5",
-              "PSRI bin3 [%] Unit 6",
-              "PSRI bin3 [%] Unit 7",
-              "PSRI bin3 [%] Unit 8",
-              "PSRI bin3 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Bin3",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        },
-        {
-          "columns": {
-            "x": "timestamp",
-            "y": [
-              "PSRI bin4 [%] Unit 1",
-              "PSRI bin4 [%] Unit 2",
-              "PSRI bin4 [%] Unit 3",
-              "PSRI bin4 [%] Unit 4",
-              "PSRI bin4 [%] Unit 5",
-              "PSRI bin4 [%] Unit 6",
-              "PSRI bin4 [%] Unit 7",
-              "PSRI bin4 [%] Unit 8",
-              "PSRI bin4 [%] Unit 9"
-            ]
-          },
-          "type": "scatter",
-          "traceNames": [
-            "Plant 1",
-            "Plant 2",
-            "Plant 3",
-            "Plant 4",
-            "Plant 5",
-            "Plant 6",
-            "Plant 7",
-            "Plant 8",
-            "Plant 9"
-          ],
-          "title": "PSRI Bin4",
-          "unit": "%",
-          "range": ["2021-04-07T01:38:49.000Z", "2021-04-21T01:36:02.000Z"]
-        }
-      ],
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/20210407_Batch03_20210421_planteye_basil+only_mod.csv",
-      "startDateTime": "2021-04-07T01:38:49.000Z",
-      "endDateTime": "2021-04-21T01:36:02.000Z"
-    },
-    {
-      "id": 94,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site1/Scene/tileset_1014_BakerOvenRock.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.04764027776696,
-        "lat": -38.64129741212718,
-        "height": 7.670984115585838
-      },
-      "boundingSphereRadius": 77.48821376832687
-    },
-    {
-      "id": 95,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site1/Scene/tileset_1014_Site1_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.0490158040333,
-        "lat": -38.6395878018063,
-        "height": 14.452854051454421
-      },
-      "boundingSphereRadius": 446.9950995064766,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 96,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site2/Scene/tileset_1014_Site2_Cesium.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.07253840180917,
-        "lat": -38.648686683027584,
-        "height": 12.033126188173595
-      },
-      "boundingSphereRadius": 384.4783637402041,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 97,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.0818565100582,
-        "lat": -38.65328777072848,
-        "height": 11.399566025919457
-      },
-      "boundingSphereRadius": 599.5781781884222,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 98,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_Rock1.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.07568021723628,
-        "lat": -38.65212568571466,
-        "height": 8.687486501187829
-      },
-      "boundingSphereRadius": 33.1957346937067,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 99,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_Rock2.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.0766655898083,
-        "lat": -38.651381931211645,
-        "height": 3.138592923956531
-      },
-      "boundingSphereRadius": 27.84504066045424,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 100,
-      "type": "ModelTileset",
-      "date": "2022-07-22T00:00:00.000Z",
-      "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site4/Scene/tileset_1014_Site4_RC.json",
-      "useProxy": true,
-      "position": {
-        "lng": 143.10602333074004,
-        "lat": -38.666463348019924,
-        "height": 13.502252199581712
-      },
-      "boundingSphereRadius": 481.91103102102863,
-      "zoom": "boundingSphere"
-    },
-    {
-      "id": 101,
-      "type": "Model",
-      "name": "Growth Capsule Model 3 - New",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule/APPF.gltf",
-      "position": {
-        "lng": 149.116541432,
-        "lat": -35.2785529873,
-        "height": 584.5890930951741
-      },
-      "rotation": {
-        "heading": 33,
-        "pitch": 0,
-        "roll": 0
-      },
-      "scale": 0.01,
-      "boundingSphereRadius": 6.354320339206865,
-      "zoom": "boundingSphere",
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule/APPF.gltf"
-      }
-    },
-    {
-      "id": 102,
-      "type": "Model",
-      "name": "Growth Capsule Model 3 - New Unlit",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule/APPF_Unlit.gltf",
-      "position": {
-        "lng": 149.116541432,
-        "lat": -35.2785529873,
-        "height": 584.5890930951741
-      },
-      "rotation": {
-        "heading": 33,
-        "pitch": 0,
-        "roll": 0
-      },
-      "scale": 0.01,
-      "boundingSphereRadius": 6.354320339206865,
-      "zoom": "boundingSphere",
-      "source": {
-        "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/Basil/Capsule/APPF_Unlit.gltf"
-      }
-    },
-    {
-      "id": 103,
-      "type": "EPTPointCloud",
-      "date": "2020-01-08T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-01-08+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 138.90648719882614,
-        "lat": -34.92713115277517,
-        "height": -305.34379883304143
-      },
-      "boundingSphereRadius": 14319.805843383436,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 104,
-      "type": "EPTPointCloud",
-      "date": "2020-01-08T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-01-08+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 138.88862111067445,
-        "lat": -34.85966292478584,
-        "height": -214.03924804658268
-      },
-      "boundingSphereRadius": 6308.340945555352
-    },
-    {
-      "id": 105,
-      "type": "EPTPointCloud",
-      "date": "2020-01-15T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-01-15+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 138.90322957872723,
-        "lat": -34.92335966192928,
-        "height": -242.6044405976808
-      },
-      "boundingSphereRadius": 14665.564314703974,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 106,
-      "type": "EPTPointCloud",
-      "date": "2020-01-26T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-01-26+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 138.88418699047457,
-        "lat": -34.902924552317174,
-        "height": 480.80286524346064
-      },
-      "boundingSphereRadius": 11071.772221582447
-    },
-    {
-      "id": 107,
-      "type": "EPTPointCloud",
-      "date": "2020-09-09T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-09-09+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 138.89335195149368,
-        "lat": -34.89246777252728,
-        "height": 442.4386541437751
-      },
-      "boundingSphereRadius": 13228.324336790998,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 108,
-      "type": "EPTPointCloud",
-      "date": "2020-09-09T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Adelaide+Hills/ept/2020-09-09+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 138.8761973143215,
-        "lat": -34.88391739576204,
-        "height": 509.78196885952786
-      },
-      "boundingSphereRadius": 2888.2118622554253
-    },
-    {
-      "id": 109,
-      "type": "EPTPointCloud",
-      "date": "2020-01-27T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-01-27+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 137.18902986431326,
-        "lat": -35.782253039425655,
-        "height": 92.28190203156086
-      },
-      "boundingSphereRadius": 44287.65977258434,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 110,
-      "type": "EPTPointCloud",
-      "date": "2020-01-27T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-01-27+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 137.0996920314918,
-        "lat": -35.771802594184294,
-        "height": -82.45897192616323
-      },
-      "boundingSphereRadius": 62789.224126557696
-    },
-    {
-      "id": 111,
-      "type": "EPTPointCloud",
-      "date": "2020-02-06T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-02-06+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 136.8638607869606,
-        "lat": -35.89318605644869,
-        "height": 120.46009265642334
-      },
-      "boundingSphereRadius": 33173.05421679532,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 112,
-      "type": "EPTPointCloud",
-      "date": "2020-02-06T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-02-06+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 136.6689829766223,
-        "lat": -35.931476390328356,
-        "height": 62.56796843676252
-      },
-      "boundingSphereRadius": 14436.655540162626
-    },
-    {
-      "id": 113,
-      "type": "EPTPointCloud",
-      "date": "2020-04-13T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-04-13+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 137.0584218076653,
-        "lat": -35.86662685224241,
-        "height": 91.88975240511134
-      },
-      "boundingSphereRadius": 66327.45548575289,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 114,
-      "type": "EPTPointCloud",
-      "date": "2020-04-13T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-04-13+-+RGB/ept.json",
-      "name": "RGB",
-      "position": {
-        "lng": 137.10258688247953,
-        "lat": -35.86277157141006,
-        "height": -22.790618586184113
-      },
-      "boundingSphereRadius": 59370.57032427051
-    },
-    {
-      "id": 115,
-      "type": "EPTPointCloud",
-      "date": "2020-09-10T00:00:00.000Z",
-      "url": "https://appf-anu.s3.ap-southeast-2.amazonaws.com/Cesium/ARA/Kangaroo+Island/ept/2020-09-10+-+LiDAR/ept.json",
-      "name": "LiDAR",
-      "position": {
-        "lng": 137.06478047687165,
-        "lat": -35.84113922202891,
-        "height": -6.143428955331402
-      },
-      "boundingSphereRadius": 77031.77845820364,
-      "styleDimension": "Classification"
-    },
-    {
-      "id": 116,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Orthophoto",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.8762539589756,
-        "lat": -36.34449855770722,
-        "height": 16
-      },
-      "bounds": [148.8748486522303, -36.34569865738969, 148.87765926572095, -36.34329845802475],
-      "minzoom": 13,
-      "maxzoom": 24,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/331340db-d00e-4b25-a663-959c0217767f/orthophoto/tiles/{z}/{x}/{y}?rescale=0%2C255"
-    },
-    {
-      "id": 117,
-      "date": "2022-02-11T00:00:00.000Z",
-      "name": "Orthophoto",
-      "type": "Imagery",
-      "position": {
-        "lng": 148.81285479884917,
-        "lat": -36.37283025695636,
-        "height": 17
-      },
-      "bounds": [
-        148.8118280462011,
-        -36.37341451178607,
-        148.81388155149727,
-        -36.37224600212665
-      ],
-      "minzoom": 14,
-      "maxzoom": 27,
-      "url": "https://asdc.cloud.edu.au/api/projects/52/tasks/4f3a6cb0-6b47-4dfc-9d10-fb84076245b3/orthophoto/tiles/{z}/{x}/{y}?rescale=0%2C255"
+   ]
+  },
+  {
+   "date": "2021-04-07T01:38:49.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.0660602569568423,
+   "url": "ion",
+   "assetId": 1058372,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
     }
-  ],
-  "categories": [
-    {
-      "id": 4,
-      "name": "AMRF"
+   },
+   "id": 74
+  },
+  {
+   "date": "2021-04-08T01:41:23.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2070396661722347,
+   "url": "ion",
+   "assetId": 1058253,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
     },
-    {
-      "id": 9,
-      "name": "APPF"
-    },
-    {
-      "id": 7,
-      "name": "ARA"
-    },
-    {
-      "id": 3,
-      "name": "Cyverse"
-    },
-    {
-      "id": 8,
-      "name": "DDP"
-    },
-    {
-      "id": 2,
-      "name": "USLN"
-    },
-    {
-      "id": 1,
-      "name": "WheatHub"
-    },
-    {
-      "id": 5,
-      "name": "Miscellaneous"
-    },
-    {
-      "id": 6,
-      "name": "Uploads"
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
     }
-  ]
+   },
+   "id": 75
+  },
+  {
+   "date": "2021-04-09T01:43:57.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2073673275302765,
+   "url": "ion",
+   "assetId": 1058259,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 76
+  },
+  {
+   "date": "2021-04-10T01:46:31.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2070096759071995,
+   "url": "ion",
+   "assetId": 1058264,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 77
+  },
+  {
+   "date": "2021-04-11T01:49:05.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.206033134552412,
+   "url": "ion",
+   "assetId": 1058266,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 78
+  },
+  {
+   "date": "2021-04-12T01:51:39.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.204956489832533,
+   "url": "ion",
+   "assetId": 1058268,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 79
+  },
+  {
+   "date": "2021-04-13T01:54:13.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2082058126445636,
+   "url": "ion",
+   "assetId": 1058272,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 80
+  },
+  {
+   "date": "2021-04-14T01:56:47.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2141481239483054,
+   "url": "ion",
+   "assetId": 1058273,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 81
+  },
+  {
+   "date": "2021-04-15T01:59:22.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2197421357005533,
+   "url": "ion",
+   "assetId": 1058275,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 82
+  },
+  {
+   "date": "2021-04-16T02:01:56.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.225047082356328,
+   "url": "ion",
+   "assetId": 1058276,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 83
+  },
+  {
+   "date": "2021-04-17T02:10:17.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2226543969545416,
+   "url": "ion",
+   "assetId": 1058277,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 84
+  },
+  {
+   "date": "2021-04-18T02:12:52.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.227192706372796,
+   "url": "ion",
+   "assetId": 1058279,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 85
+  },
+  {
+   "date": "2021-04-19T02:15:26.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2326780796767376,
+   "url": "ion",
+   "assetId": 1058282,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 86
+  },
+  {
+   "date": "2021-04-20T02:18:01.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.235343887700023,
+   "url": "ion",
+   "assetId": 1058283,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 87
+  },
+  {
+   "date": "2021-04-21T01:36:02.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.235105656879901,
+   "url": "ion",
+   "assetId": 1058286,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 88
+  },
+  {
+   "date": "2021-04-22T01:38:37.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2372642732886159,
+   "url": "ion",
+   "assetId": 1058289,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 89
+  },
+  {
+   "date": "2021-04-23T01:41:12.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2376670315772444,
+   "url": "ion",
+   "assetId": 1058291,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 90
+  },
+  {
+   "date": "2021-04-24T01:43:29.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2406630022304648,
+   "url": "ion",
+   "assetId": 1058292,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 91
+  },
+  {
+   "date": "2021-04-25T01:46:03.000Z",
+   "name": "Point Cloud",
+   "type": "PointCloud",
+   "position": {
+    "lng": 149.1165620163,
+    "lat": -35.2785386386,
+    "height": 585.9090930951741
+   },
+   "boundingSphereRadius": 1.2400056219318651,
+   "url": "ion",
+   "assetId": 1058293,
+   "zoom": {
+    "position": {
+     "x": -4473969.021039927,
+     "y": 2675859.8382993676,
+     "z": -3663473.9492901363
+    },
+    "orientation": {
+     "direction": {
+      "x": 0.26524279891146396,
+      "y": -0.687458671780486,
+      "z": -0.6760523886648302
+     },
+     "up": {
+      "x": -0.6808481284039688,
+      "y": 0.3629327741471439,
+      "z": -0.6361804991499435
+     }
+    }
+   },
+   "id": 92
+  },
+  {
+   "id": 94,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site1/Scene/tileset_1014_BakerOvenRock.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.04764027776696,
+    "lat": -38.64129741212718,
+    "height": 7.670984115585838
+   },
+   "boundingSphereRadius": 77.48821376832687
+  },
+  {
+   "id": 95,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site1/Scene/tileset_1014_Site1_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.0490158040333,
+    "lat": -38.6395878018063,
+    "height": 14.452854051454421
+   },
+   "boundingSphereRadius": 446.9950995064766,
+   "zoom": "boundingSphere"
+  },
+  {
+   "id": 96,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site2/Scene/tileset_1014_Site2_Cesium.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.07253840180917,
+    "lat": -38.648686683027584,
+    "height": 12.033126188173595
+   },
+   "boundingSphereRadius": 384.4783637402041,
+   "zoom": "boundingSphere"
+  },
+  {
+   "id": 97,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.0818565100582,
+    "lat": -38.65328777072848,
+    "height": 11.399566025919457
+   },
+   "boundingSphereRadius": 599.5781781884222,
+   "zoom": "boundingSphere"
+  },
+  {
+   "id": 98,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_Rock1.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.07568021723628,
+    "lat": -38.65212568571466,
+    "height": 8.687486501187829
+   },
+   "boundingSphereRadius": 33.1957346937067,
+   "zoom": "boundingSphere"
+  },
+  {
+   "id": 99,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site3/Scene/tileset_1014_Site3_Rock2.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.0766655898083,
+    "lat": -38.651381931211645,
+    "height": 3.138592923956531
+   },
+   "boundingSphereRadius": 27.84504066045424,
+   "zoom": "boundingSphere"
+  },
+  {
+   "id": 100,
+   "type": "ModelTileset",
+   "date": "2022-07-22T00:00:00.000Z",
+   "url": "https://swift.rc.nectar.org.au/v1/AUTH_9f7c80bfd20f45bebc780b06c405f0df/ddp-projects/1014_TwelveApostlesCliffSurvey/Site4/Scene/tileset_1014_Site4_RC.json",
+   "useProxy": true,
+   "position": {
+    "lng": 143.10602333074004,
+    "lat": -38.666463348019924,
+    "height": 13.502252199581712
+   },
+   "boundingSphereRadius": 481.91103102102863,
+   "zoom": "boundingSphere"
+  }
+ ],
+ "categories": [
+  {
+   "id": 9,
+   "name": "APPF"
+  },
+  {
+   "id": 3,
+   "name": "Cyverse"
+  },
+  {
+   "id": 8,
+   "name": "DDP"
+  }
+ ]
 }

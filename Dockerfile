@@ -1,9 +1,5 @@
-FROM ubuntu:20.04
-ENV DEBIAN_FRONTEND=noninteractive 
-RUN apt update
-RUN apt -y install curl
-RUN curl -sL https://deb.nodesource.com/setup_16.x | bash -
-RUN apt install -y nodejs
+FROM node:16-bullseye
+ENV DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
 COPY package.json /app
 RUN npm install

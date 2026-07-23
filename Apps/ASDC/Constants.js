@@ -1,11 +1,14 @@
-export const cesiumIonAccessToken =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI1NWZkNGFlZS1iNzVhLTRmNTAtOThmYi1kMTI1MjlmOTVlNjciLCJpZCI6NzIyNTQsImlhdCI6MTYzNTkwNDI4OX0.EXVvJZa8yaugMmQNkc9pjWfrjqeOpZ8Jg7_0Hdwnb1A";
+// Runtime configuration injected by server.cjs at /cesium/Apps/ASDC/runtime-config.js
+// (env vars CESIUM_ION_TOKEN, baseURL, INDEX_FILE). Falls back to legacy behaviour.
+const cfg =
+  (typeof window !== "undefined" && window.__ASDC_CONFIG__) || {};
 
-// export const baseURL =  "https://dev.asdc.cloud.edu.au";
-// export const baseURL =  "https://asdc.cloud.edu.au";
+export const cesiumIonAccessToken = cfg.ionToken || "";
+
 export const baseURL =
-  window.location.hostname == "localhost"
-    ? "https://dev.asdc.cloud.edu.au"
+  cfg.baseURL ||
+  (window.location.hostname == "localhost"
+    ? `${window.location.protocol}//${window.location.host}`
     : `${window.location.protocol}//${window.location.host
         .split(".")
         .slice(
@@ -15,7 +18,7 @@ export const baseURL =
             ? window.location.host.split(".").length - 4
             : 0
         )
-        .join(".")}`;
+        .join(".")}`);
 
 // export const eptServer = "http://localhost:3000";
 // export const eptServer = "http://192.168.99.100:3000";

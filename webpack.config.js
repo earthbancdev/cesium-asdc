@@ -38,6 +38,7 @@ module.exports = {
         { from: "./Apps/TimelineDemo", to: "../TimelineDemo" },
         { from: "./Apps/ASDC/index.json", to: "./index.json" },
         { from: "./Apps/ASDC/Box.glb", to: "./Box.glb" },
+        { from: "./Apps/ASDC/ASDC_logo.png", to: "./ASDC_logo.png" },
         { from: "./ThirdParty", to: "../../ThirdParty" },
         // { from: "./node_modules/cesium/Build", to: "../../Build" },
       ],

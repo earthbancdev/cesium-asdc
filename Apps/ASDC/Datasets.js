@@ -615,11 +615,7 @@ export const loadDataContent = async (
       }
       fetch(eptURL, {
         cache: "no-store",
-        credentials:
-          eptURL.startsWith("https://asdc.cloud.edu.au/") ||
-          eptURL.startsWith("https://dev.asdc.cloud.edu.au/")
-            ? "include"
-            : "omit",
+        credentials: eptURL.startsWith(baseURL + "/") ? "include" : "omit",
       })
         .then((response) => response.text())
         .then(async (text) => {
