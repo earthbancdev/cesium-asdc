@@ -153,7 +153,7 @@ export class cropPolygon {
 
         this.normals.push(topN);
 
-        var plane = new Cesium.Plane.fromPointNormal(c, topN);
+        var plane = Cesium.Plane.fromPointNormal(c, topN);
         var cplane = new Cesium.ClippingPlane(plane.normal, plane.distance);
         this.cplanes.push(cplane);
 
@@ -161,7 +161,7 @@ export class cropPolygon {
 
         this.normals.push(bottomN);
 
-        var plane2 = new Cesium.Plane.fromPointNormal(this.lcs[0], bottomN);
+        var plane2 = Cesium.Plane.fromPointNormal(this.lcs[0], bottomN);
         var cplane2 = new Cesium.ClippingPlane(plane2.normal, plane2.distance);
         this.cplanes.push(cplane2);
 
@@ -361,7 +361,7 @@ export class cropPolygon {
     this.lcs = lcs;
 
     this.planes = this.normals.map((n, i) => {
-      return new Cesium.Plane.fromPointNormal(lcs[i], n);
+      return Cesium.Plane.fromPointNormal(lcs[i], n);
     });
 
     this.cplanes = this.planes.map((plane) => {
@@ -375,7 +375,7 @@ export class cropPolygon {
     });
 
     var planes = this.normals.map((n, i) => {
-      return new Cesium.Plane.fromPointNormal(this.lcs[i], n);
+      return Cesium.Plane.fromPointNormal(this.lcs[i], n);
     });
 
     this.planes = planes;

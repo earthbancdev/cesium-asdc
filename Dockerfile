@@ -1,4 +1,4 @@
-FROM node:16-bullseye
+FROM node:22-bookworm
 ENV DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
 COPY package.json /app

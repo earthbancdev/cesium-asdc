@@ -304,10 +304,10 @@ export class cropRectangle {
       var normals = this.normals;
     }
 
-    var plane1 = new Cesium.Plane.fromPointNormal(p1, normals[0]);
-    var plane2 = new Cesium.Plane.fromPointNormal(p2, normals[1]);
-    var plane3 = new Cesium.Plane.fromPointNormal(p3, normals[2]);
-    var plane4 = new Cesium.Plane.fromPointNormal(p1, normals[3]);
+    var plane1 = Cesium.Plane.fromPointNormal(p1, normals[0]);
+    var plane2 = Cesium.Plane.fromPointNormal(p2, normals[1]);
+    var plane3 = Cesium.Plane.fromPointNormal(p3, normals[2]);
+    var plane4 = Cesium.Plane.fromPointNormal(p1, normals[3]);
 
     this.planes = [plane1, plane2, plane3, plane4];
   };
@@ -350,13 +350,13 @@ export class cropRectangle {
       var normals = this.normals;
     }
 
-    var plane1 = new Cesium.Plane.fromPointNormal(this.points[0], normals[0]);
-    var plane2 = new Cesium.Plane.fromPointNormal(this.points[1], normals[1]);
-    var plane3 = new Cesium.Plane.fromPointNormal(this.points[2], normals[2]);
-    var plane4 = new Cesium.Plane.fromPointNormal(this.points[0], normals[3]);
+    var plane1 = Cesium.Plane.fromPointNormal(this.points[0], normals[0]);
+    var plane2 = Cesium.Plane.fromPointNormal(this.points[1], normals[1]);
+    var plane3 = Cesium.Plane.fromPointNormal(this.points[2], normals[2]);
+    var plane4 = Cesium.Plane.fromPointNormal(this.points[0], normals[3]);
 
-    var plane5 = new Cesium.Plane.fromPointNormal(p5, normals[4]);
-    var plane6 = new Cesium.Plane.fromPointNormal(this.points[0], normals[5]);
+    var plane5 = Cesium.Plane.fromPointNormal(p5, normals[4]);
+    var plane6 = Cesium.Plane.fromPointNormal(this.points[0], normals[5]);
 
     this.planes = [plane1, plane2, plane3, plane4, plane5, plane6];
 
@@ -459,7 +459,7 @@ export class cropRectangle {
         south,
       ];
 
-      var cartesianCoords = new Cesium.Cartesian3.fromRadiansArray(coords);
+      var cartesianCoords = Cesium.Cartesian3.fromRadiansArray(coords);
 
       var cartoCoords =
         Cesium.Ellipsoid.WGS84.cartesianArrayToCartographicArray(

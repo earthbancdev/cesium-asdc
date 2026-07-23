@@ -76,7 +76,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
   });
 
   if (assetDates[0]) {
-    viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+    viewer.clock.currentTime = Cesium.JulianDate.fromDate(
       new Date(assetDates[0])
     );
   }
@@ -89,7 +89,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
     //Influx charts and Image Series from 2 weeks before
     if (assetDataset[0].endDateTime) {
       var initialDate = new Date(assetDataset[0].endDateTime);
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(initialDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(initialDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -105,7 +105,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
       }
     } else {
       var currentDate = new Date();
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(currentDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(currentDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -123,7 +123,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
   } else if (assetDataset[0]["type"] === "CSV") {
     if (assetDataset[0].endDateTime) {
       if (assetDataset[0].startDateTime) {
-        viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+        viewer.clock.currentTime = Cesium.JulianDate.fromDate(
           new Date(assetDataset[0].endDateTime)
         );
         viewer.timeline.updateFromClock();
@@ -147,7 +147,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
         }
       } else {
         var initialDate = new Date(assetDataset[0].endDateTime);
-        viewer.clock.currentTime = new Cesium.JulianDate.fromDate(initialDate);
+        viewer.clock.currentTime = Cesium.JulianDate.fromDate(initialDate);
         viewer.timeline.updateFromClock();
         if (timelineOnDataSelect) {
           viewer.timeline.zoomTo(
@@ -166,7 +166,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
       }
     } else {
       var currentDate = new Date();
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(currentDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(currentDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -216,7 +216,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
           minDate.toString() !== "Invalid Date" &&
           maxDate.toString() !== "Invalid Date"
         ) {
-          viewer.clock.currentTime = new Cesium.JulianDate.fromDate(minDate);
+          viewer.clock.currentTime = Cesium.JulianDate.fromDate(minDate);
           viewer.timeline.updateFromClock();
           if (timelineOnDataSelect) {
             var diff = new Date(
@@ -234,7 +234,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
         } else {
           //point clouds with no date
           // var currentDate = new Date();
-          // viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+          // viewer.clock.currentTime = Cesium.JulianDate.fromDate(
           //     new Date()
           // );
           // viewer.timeline.updateFromClock();
@@ -248,7 +248,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
       } else {
         //Other data types with no date
         // var currentDate = new Date();
-        // viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+        // viewer.clock.currentTime = Cesium.JulianDate.fromDate(
         //     new Date()
         // );
         // viewer.timeline.updateFromClock();
@@ -359,7 +359,7 @@ export const loadAsset = (asset, timeline, timelineTrack) => {
     //     }
     //   } else if (assetDataset[0]["type"] === "Imagery") {
     //     var data = assetDataset[0];
-    //     var rectangle = new Cesium.Rectangle.fromDegrees(
+    //     var rectangle = Cesium.Rectangle.fromDegrees(
     //       data.bounds[0],
     //       data.bounds[1],
     //       data.bounds[2],
@@ -409,7 +409,7 @@ export const loadDataContent = async (
     //Influx charts and Image Series from 2 weeks before
     if (data.endDateTime) {
       var initialDate = new Date(data.endDateTime);
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(initialDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(initialDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -425,7 +425,7 @@ export const loadDataContent = async (
       }
     } else {
       var currentDate = new Date();
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(currentDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(currentDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -443,7 +443,7 @@ export const loadDataContent = async (
   } else if (data["type"] === "CSV") {
     if (data.endDateTime) {
       if (data.startDateTime) {
-        viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+        viewer.clock.currentTime = Cesium.JulianDate.fromDate(
           new Date(data.endDateTime)
         );
         viewer.timeline.updateFromClock();
@@ -463,7 +463,7 @@ export const loadDataContent = async (
         }
       } else {
         var initialDate = new Date(data.endDateTime);
-        viewer.clock.currentTime = new Cesium.JulianDate.fromDate(initialDate);
+        viewer.clock.currentTime = Cesium.JulianDate.fromDate(initialDate);
         viewer.timeline.updateFromClock();
         if (timelineOnDataSelect) {
           viewer.timeline.zoomTo(
@@ -482,7 +482,7 @@ export const loadDataContent = async (
       }
     } else {
       var currentDate = new Date();
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(currentDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(currentDate);
       viewer.timeline.updateFromClock();
       if (timelineOnDataSelect) {
         viewer.timeline.zoomTo(
@@ -507,6 +507,7 @@ export const loadDataContent = async (
           {
             maximumScreenSpaceError:
             ((100 - MSSE) / 100) * viewer.canvas.height * 0.25,
+              dynamicScreenSpaceError: false,
           }
         )
       } else {
@@ -518,6 +519,7 @@ export const loadDataContent = async (
             }),{
               maximumScreenSpaceError:
               ((100 - MSSE) / 100) * viewer.canvas.height * 0.25,
+              dynamicScreenSpaceError: false,
             })
       }
       
@@ -545,7 +547,7 @@ export const loadDataContent = async (
       // console.log(carto.height);
       if (data["position"]) {
         var offset = Cesium.Cartographic.toCartesian(
-          new Cesium.Cartographic.fromDegrees(
+          Cesium.Cartographic.fromDegrees(
             data["position"]["lng"],
             data["position"]["lat"],
             data["position"]["height"]
@@ -650,6 +652,7 @@ export const loadDataContent = async (
               }`,{
                 maximumScreenSpaceError:
                     ((100 - MSSE) / 100) * viewer.canvas.height * 0.25,
+              dynamicScreenSpaceError: false,
               })
               tilesets[asset["id"]][data.id].push(
                 viewer.scene.primitives.add(
@@ -671,6 +674,7 @@ export const loadDataContent = async (
             }`,{
               maximumScreenSpaceError:
                   ((100 - MSSE) / 100) * viewer.canvas.height * 0.25,
+              dynamicScreenSpaceError: false,
             })
             tilesets[asset["id"]][data.id] = viewer.scene.primitives.add(tileset);
 
@@ -708,7 +712,7 @@ export const loadDataContent = async (
 
             if (data["position"]) {
               var offset = Cesium.Cartographic.toCartesian(
-                new Cesium.Cartographic.fromDegrees(
+                Cesium.Cartographic.fromDegrees(
                   data["position"]["lng"],
                   data["position"]["lat"],
                   data["position"]["height"]
@@ -756,7 +760,7 @@ export const loadDataContent = async (
                   proxy: new Cesium.DefaultProxy("/cesium/proxy/"),
                 }),
             rectangle: data.bounds
-              ? new Cesium.Rectangle.fromDegrees(
+              ? Cesium.Rectangle.fromDegrees(
                   data.bounds[0],
                   data.bounds[1],
                   data.bounds[2],
@@ -847,7 +851,7 @@ export const loadDataContent = async (
             0,
             5000
           ),
-          color: new Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
+          color: Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
           show: billboard,
         },
       });
@@ -902,7 +906,7 @@ export const loadDataContent = async (
             entities[data.asset.id][data.id].polygon.material =
               new Cesium.ImageMaterialProperty({
                 image: imageUrl,
-                color: new Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
+                color: Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
               });
 
             entities[data.asset.id][data.id].billboard.image = imageUrl;
@@ -941,7 +945,7 @@ export const loadDataContent = async (
             entities[data.asset.id][data.id].polygon.material =
               new Cesium.ImageMaterialProperty({
                 image: imageUrl,
-                color: new Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
+                color: Cesium.Color.fromAlpha(Cesium.Color.WHITE, 1),
               });
 
             entities[data.asset.id][data.id].billboard.image = imageUrl;
@@ -1127,7 +1131,7 @@ export const loadDataContent = async (
           }
         } else if (data["type"] === "Imagery") {
           if (data.bounds) {
-            var rectangle = new Cesium.Rectangle.fromDegrees(
+            var rectangle = Cesium.Rectangle.fromDegrees(
               data.bounds[0],
               data.bounds[1],
               data.bounds[2],
@@ -1190,7 +1194,7 @@ export const loadDataContent = async (
             )
           );
 
-        viewer.clock.currentTime = new Cesium.JulianDate.fromDate(date);
+        viewer.clock.currentTime = Cesium.JulianDate.fromDate(date);
         viewer.timeline.updateFromClock();
         if (timelineOnDataSelect) {
           viewer.timeline.zoomTo(
@@ -1208,7 +1212,7 @@ export const loadDataContent = async (
       } else {
         //point clouds with no date
         // var currentDate = new Date();
-        // viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+        // viewer.clock.currentTime = Cesium.JulianDate.fromDate(
         //     new Date()
         // );
         // viewer.timeline.updateFromClock();
@@ -1222,7 +1226,7 @@ export const loadDataContent = async (
     } else {
       //Other data types with no date
       // var currentDate = new Date();
-      // viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+      // viewer.clock.currentTime = Cesium.JulianDate.fromDate(
       //     new Date()
       // );
       // viewer.timeline.updateFromClock();
@@ -1415,7 +1419,7 @@ export const loadData = (
                 ]
               );
 
-              var rectangle = new Cesium.Rectangle.fromDegrees(
+              var rectangle = Cesium.Rectangle.fromDegrees(
                 nw[0],
                 nw[1],
                 se[0],
@@ -1804,7 +1808,7 @@ Cesium.TimelineTrack.prototype.render = function (context, renderState) {
         context.closePath();
 
         // document.getElementsByClassName("cesium-timeline-main")[0].onclick=()=>{
-        //   interval.data.viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+        //   interval.data.viewer.clock.currentTime = Cesium.JulianDate.fromDate(
         //     new Date(interval.data.data.date)
         //   );
         //   interval.data.viewer.timeline.updateFromClock();
@@ -1864,7 +1868,7 @@ Cesium.TimelineTrack.prototype.render = function (context, renderState) {
           context.closePath();
 
           // document.getElementsByClassName("cesium-timeline-main")[0].onclick=()=>{
-          //   interval.data.viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+          //   interval.data.viewer.clock.currentTime = Cesium.JulianDate.fromDate(
           //     new Date(interval.data.data.date)
           //   );
           //   interval.data.viewer.timeline.updateFromClock();
@@ -1919,7 +1923,7 @@ export const syncTimeline = (setCurrentTime) => {
     maxDate.toString() !== "Invalid Date"
   ) {
     if (setCurrentTime) {
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(minDate);
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(minDate);
       viewer.timeline.updateFromClock();
     }
 
@@ -2433,7 +2437,7 @@ export const fetchPublicTask = () => {
                   ]
                 );
 
-                var rectangle = new Cesium.Rectangle.fromDegrees(
+                var rectangle = Cesium.Rectangle.fromDegrees(
                   nw[0],
                   nw[1],
                   se[0],

@@ -561,11 +561,10 @@ export const loadSelectedDataIDs = (fly) => {
                   tilesets[data.asset.id] &&
                   tilesets[data.asset.id][data.id]
                 ) {
-                  if (tilesets[data.asset.id][data.id].ready) {
-                    applyStyle(selectedDimension);
-                    setupStyleToolbar(tilesets[data.asset.id][data.id]);
-                    clearInterval(checkTilesetTimer);
-                  }
+                  // 1.107+: existence implies ready (fromUrl/fromIonAssetId)
+                  applyStyle(selectedDimension);
+                  setupStyleToolbar(tilesets[data.asset.id][data.id]);
+                  clearInterval(checkTilesetTimer);
                 }
               }
             }
@@ -1098,7 +1097,7 @@ const handleDataCheckboxChange = (
     }
 
     if (new Date(data.date) != "Invalid Date") {
-      viewer.clock.currentTime = new Cesium.JulianDate.fromDate(
+      viewer.clock.currentTime = Cesium.JulianDate.fromDate(
         new Date(data.date)
       );
     }
@@ -1917,7 +1916,7 @@ const createMarkersDataSource = () => {
       var data = datasets.find((d) => d.id == id);
 
       if (data && data.bounds) {
-        var rect = new Cesium.Rectangle.fromDegrees(
+        var rect = Cesium.Rectangle.fromDegrees(
           data.bounds[0],
           data.bounds[1],
           data.bounds[2],
@@ -2743,7 +2742,7 @@ const createAssetDiv = (asset, uploads, datesPanelDiv) => {
               tilesets[data.asset.id][data.id].boundingSphereCenter
             ) {
               var offset = Cesium.Cartographic.toCartesian(
-                new Cesium.Cartographic.fromDegrees(
+                Cesium.Cartographic.fromDegrees(
                   data["position"]["lng"],
                   data["position"]["lat"],
                   data["position"]["height"]
@@ -3057,7 +3056,7 @@ const createAssetDiv = (asset, uploads, datesPanelDiv) => {
               tilesets[data.asset.id][data.id].boundingSphereCenter
             ) {
               var offset = Cesium.Cartographic.toCartesian(
-                new Cesium.Cartographic.fromDegrees(
+                Cesium.Cartographic.fromDegrees(
                   data["position"]["lng"],
                   data["position"]["lat"],
                   data["position"]["height"]
@@ -3795,8 +3794,8 @@ const createAssetDiv = (asset, uploads, datesPanelDiv) => {
             function checkTileset() {
               if (
                 tilesets[data.asset.id] &&
-                tilesets[data.asset.id][data.id] &&
-                tilesets[data.asset.id][data.id].ready
+                tilesets[data.asset.id][data.id]
+                // 1.107+: existence implies ready
               ) {
                 cropBoxes[data.id] = new cropBox(data);
                 clearInterval(tilesetTimer);
@@ -3883,7 +3882,7 @@ const createAssetDiv = (asset, uploads, datesPanelDiv) => {
               ) {
                 if (data["position"]) {
                   var offset = Cesium.Cartographic.toCartesian(
-                    new Cesium.Cartographic.fromDegrees(
+                    Cesium.Cartographic.fromDegrees(
                       data["position"]["lng"],
                       data["position"]["lat"],
                       data["position"]["height"]

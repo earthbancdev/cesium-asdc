@@ -281,10 +281,10 @@ export class cropRectangleMap {
 
     var normals = this.normals;
 
-    var plane1 = new Cesium.Plane.fromPointNormal(p1, normals[0]);
-    var plane2 = new Cesium.Plane.fromPointNormal(p2, normals[1]);
-    var plane3 = new Cesium.Plane.fromPointNormal(p3, normals[2]);
-    var plane4 = new Cesium.Plane.fromPointNormal(p1, normals[3]);
+    var plane1 = Cesium.Plane.fromPointNormal(p1, normals[0]);
+    var plane2 = Cesium.Plane.fromPointNormal(p2, normals[1]);
+    var plane3 = Cesium.Plane.fromPointNormal(p3, normals[2]);
+    var plane4 = Cesium.Plane.fromPointNormal(p1, normals[3]);
 
     this.planes = [plane1, plane2, plane3, plane4];
   };

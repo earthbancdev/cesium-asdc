@@ -504,10 +504,10 @@
             }
 
             Promise.all(metaDataPromises)
-              .then((metadata) => {
+              .then(async (metadata) => {
                 var metadataIndex = 0;
                 var samplePromises = [];
-                var terrainProvider = Cesium.createWorldTerrain();
+                var terrainProvider = await Cesium.createWorldTerrainAsync();
                 if (Array.isArray(odmProjects)) {
                   odmProjects.map((project, projectIndex) => {
                     var projectMember = {
@@ -561,7 +561,7 @@
                           )
                         ) {
                           if (metadata[metadataIndex]) {
-                            var rectangle = new Cesium.Rectangle.fromDegrees(
+                            var rectangle = Cesium.Rectangle.fromDegrees(
                               metadata[metadataIndex].bounds.value[0],
                               metadata[metadataIndex].bounds.value[1],
                               metadata[metadataIndex].bounds.value[2],
@@ -819,10 +819,10 @@
           });
 
           Promise.all(metaDataPromises)
-            .then((metadata) => {
+            .then(async (metadata) => {
               var metadataIndex = 0;
               var samplePromises = [];
-              var terrainProvider = Cesium.createWorldTerrain();
+              var terrainProvider = await Cesium.createWorldTerrainAsync();
 
               if (metadata[metadataIndex]) {
                 var truncate = true;
@@ -861,7 +861,7 @@
               var imageryTypes = ["Orthophoto", "DSM", "DTM"];
               imageryTypes.map((imageryType) => {
                 if (metadata[metadataIndex]) {
-                  var rectangle = new Cesium.Rectangle.fromDegrees(
+                  var rectangle = Cesium.Rectangle.fromDegrees(
                     metadata[metadataIndex].bounds.value[0],
                     metadata[metadataIndex].bounds.value[1],
                     metadata[metadataIndex].bounds.value[2],
@@ -1027,10 +1027,10 @@
           }
         });
         Promise.all(metaDataPromises)
-          .then((metadata) => {
+          .then(async (metadata) => {
             var metadataIndex = 0;
             var samplePromises = [];
-            var terrainProvider = Cesium.createWorldTerrain();
+            var terrainProvider = await Cesium.createWorldTerrainAsync();
             if (
               publicTask.available_assets.includes("georeferenced_model.laz")
             ) {
@@ -1067,7 +1067,7 @@
                 )
               ) {
                 if (metadata[metadataIndex]) {
-                  var rectangle = new Cesium.Rectangle.fromDegrees(
+                  var rectangle = Cesium.Rectangle.fromDegrees(
                     metadata[metadataIndex].bounds.value[0],
                     metadata[metadataIndex].bounds.value[1],
                     metadata[metadataIndex].bounds.value[2],

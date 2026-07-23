@@ -211,7 +211,8 @@ export const applyAlpha = (alpha, asset, data) => {
 
         applyStyle(selectedDimension);
       } else {
-        tilesets[asset.id][data.id].readyPromise.then((t) => {
+        // 1.107+: no readyPromise; tilesets are ready on creation
+        Promise.resolve(tilesets[asset.id][data.id]).then((t) => {
           tilesets[asset.id][data.id].style = new Cesium.Cesium3DTileStyle({
             color: `rgba(\${COLOR}.r * 255,\${COLOR}.g * 255,\${COLOR}.b * 255,${alpha})`,
             pointSize:pointSize

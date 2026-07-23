@@ -133,7 +133,7 @@ if (window.self !== window.top) {
 setViewer(
   new Cesium.Viewer("cesiumContainer", {
     //imageryProvider: new Cesium.IonImageryProvider({ assetId: 3954 }),//sentinel-2
-    terrainProvider: Cesium.createWorldTerrain({ requestWaterMask: false }),
+    terrain: Cesium.Terrain.fromWorldTerrain({ requestWaterMask: false }),
     vrButton: true,
     fullscreenElement: "cesiumContainer",
     animation: false,
@@ -334,7 +334,8 @@ export const applyInit = async () => {
     if (init.cropBoxes || init.cropRectangles) {
       selectedDatasets.map((data) => {
         if (init.cropBoxes[data.id]) {
-          tilesets[data.asset["id"]][data.id].readyPromise.then(function (
+          // 1.107+: tilesets from fromUrl/fromIonAssetId are ready on creation
+          Promise.resolve(tilesets[data.asset["id"]][data.id]).then(function (
             tileset
           ) {
             if (!cropBoxes[data.id]) {
@@ -617,7 +618,7 @@ var cameraMoveEndListener = () => {
           var height = data.position.height;
 
           var dataPosition = Cesium.Cartographic.toCartesian(
-            new Cesium.Cartographic.fromDegrees(lng, lat, height)
+            Cesium.Cartographic.fromDegrees(lng, lat, height)
           );
 
           var distance = Cesium.Cartesian3.distance(
@@ -625,7 +626,7 @@ var cameraMoveEndListener = () => {
             dataPosition
           );
           if (data.bounds) {
-            var rect = new Cesium.Rectangle.fromDegrees(
+            var rect = Cesium.Rectangle.fromDegrees(
               data.bounds[0],
               data.bounds[1],
               data.bounds[2],
@@ -1409,7 +1410,7 @@ clipExportButton.onclick = (e) => {
 
           if (data.position && t.boundingSphereCenter) {
             var offset = Cesium.Cartographic.toCartesian(
-              new Cesium.Cartographic.fromDegrees(
+              Cesium.Cartographic.fromDegrees(
                 data["position"]["lng"],
                 data["position"]["lat"],
                 data["position"]["height"]
